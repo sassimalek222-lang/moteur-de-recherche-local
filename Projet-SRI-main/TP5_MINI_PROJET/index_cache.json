@@ -1,0 +1,5213 @@
+{
+  "nb_docs": 25,
+  "idf": {
+    "algorithmique": 3.5649493574615367,
+    "étude": 3.5649493574615367,
+    "algorithmes": 2.6486586255873816,
+    "efficacité": 3.5649493574615367,
+    "complexité": 3.5649493574615367,
+    "temporelle": 3.5649493574615367,
+    "mesure": 3.5649493574615367,
+    "temps": 3.5649493574615367,
+    "exécution": 2.8718021769015913,
+    "fonction": 3.5649493574615367,
+    "taille": 3.5649493574615367,
+    "données": 1.7731898882334818,
+    "spatiale": 3.5649493574615367,
+    "mémoire": 3.159484249353372,
+    "utilisée": 2.6486586255873816,
+    "tri": 3.5649493574615367,
+    "rapide": 3.5649493574615367,
+    "fusion": 3.5649493574615367,
+    "sont": 1.3677247801253174,
+    "fondamentaux": 3.5649493574615367,
+    "recherche": 3.5649493574615367,
+    "binaire": 3.5649493574615367,
+    "exemple": 3.5649493574615367,
+    "algorithme": 3.5649493574615367,
+    "efficace": 3.5649493574615367,
+    "graphes": 3.5649493574615367,
+    "arbres": 3.5649493574615367,
+    "structures": 3.159484249353372,
+    "importantes": 3.5649493574615367,
+    "bases": 3.5649493574615367,
+    "systèmes": 2.3121863889661687,
+    "organisés": 3.5649493574615367,
+    "stocker": 3.5649493574615367,
+    "récupérer": 3.5649493574615367,
+    "informations": 3.5649493574615367,
+    "relationnelles": 3.5649493574615367,
+    "utilisent": 2.8718021769015913,
+    "sql": 3.159484249353372,
+    "tables": 3.5649493574615367,
+    "liées": 3.5649493574615367,
+    "nosql": 3.5649493574615367,
+    "mongodb": 3.5649493574615367,
+    "redis": 3.5649493574615367,
+    "cassandra": 3.5649493574615367,
+    "offrent": 3.159484249353372,
+    "flexibilité": 3.159484249353372,
+    "non": 3.159484249353372,
+    "structurées": 3.5649493574615367,
+    "indexation": 3.5649493574615367,
+    "améliore": 3.159484249353372,
+    "performances": 3.5649493574615367,
+    "requêtes": 3.5649493574615367,
+    "transactions": 3.159484249353372,
+    "acid": 3.5649493574615367,
+    "garantissent": 3.159484249353372,
+    "cohérence": 3.5649493574615367,
+    "blockchain": 3.5649493574615367,
+    "technologie": 3.5649493574615367,
+    "registre": 3.5649493574615367,
+    "distribué": 3.159484249353372,
+    "immuable": 3.5649493574615367,
+    "regroupées": 3.5649493574615367,
+    "blocs": 3.5649493574615367,
+    "liés": 3.5649493574615367,
+    "cryptographiquement": 3.5649493574615367,
+    "bitcoin": 3.5649493574615367,
+    "ethereum": 3.5649493574615367,
+    "principales": 2.8718021769015913,
+    "cryptomonnaies": 3.5649493574615367,
+    "contrats": 3.5649493574615367,
+    "intelligents": 3.5649493574615367,
+    "automatisent": 2.8718021769015913,
+    "accords": 3.5649493574615367,
+    "intermédiaire": 3.5649493574615367,
+    "preuve": 3.5649493574615367,
+    "travail": 2.8718021769015913,
+    "enjeu": 3.5649493574615367,
+    "mécanismes": 3.5649493574615367,
+    "consensus": 3.5649493574615367,
+    "finance": 2.8718021769015913,
+    "supply": 3.5649493574615367,
+    "chain": 3.5649493574615367,
+    "santé": 2.8718021769015913,
+    "cloud": 3.5649493574615367,
+    "computing": 3.159484249353372,
+    "offre": 3.5649493574615367,
+    "ressources": 3.159484249353372,
+    "informatiques": 2.6486586255873816,
+    "demande": 3.5649493574615367,
+    "via": 3.5649493574615367,
+    "internet": 2.8718021769015913,
+    "aws": 3.5649493574615367,
+    "azure": 3.5649493574615367,
+    "google": 3.159484249353372,
+    "principaux": 3.159484249353372,
+    "fournisseurs": 3.5649493574615367,
+    "modèles": 2.3121863889661687,
+    "incluent": 2.8718021769015913,
+    "iaas": 3.5649493574615367,
+    "paas": 3.5649493574615367,
+    "saas": 3.5649493574615367,
+    "virtualisation": 3.5649493574615367,
+    "permet": 1.9555114450274362,
+    "isolation": 3.5649493574615367,
+    "conteneurs": 3.5649493574615367,
+    "docker": 3.159484249353372,
+    "facilitent": 2.8718021769015913,
+    "déploiement": 3.159484249353372,
+    "applications": 2.8718021769015913,
+    "kubernetes": 3.159484249353372,
+    "orchestre": 3.5649493574615367,
+    "grande": 3.159484249353372,
+    "échelle": 3.159484249353372,
+    "réduit": 3.5649493574615367,
+    "coûts": 3.5649493574615367,
+    "infrastructure": 3.159484249353372,
+    "science": 3.159484249353372,
+    "combine": 3.159484249353372,
+    "statistiques": 3.5649493574615367,
+    "programmation": 2.8718021769015913,
+    "expertise": 3.5649493574615367,
+    "métier": 3.5649493574615367,
+    "exploration": 3.5649493574615367,
+    "eda": 3.5649493574615367,
+    "révèle": 3.5649493574615367,
+    "patterns": 2.8718021769015913,
+    "anomalies": 3.5649493574615367,
+    "visualisation": 3.5649493574615367,
+    "matplotlib": 3.5649493574615367,
+    "seaborn": 3.5649493574615367,
+    "aide": 3.5649493574615367,
+    "comprendre": 3.159484249353372,
+    "préparation": 3.5649493574615367,
+    "représente": 3.5649493574615367,
+    "prédictifs": 3.159484249353372,
+    "caractéristiques": 3.5649493574615367,
+    "prédictions": 3.5649493574615367,
+    "évaluation": 3.5649493574615367,
+    "utilise": 2.1786549963416464,
+    "métriques": 3.5649493574615367,
+    "accuracy": 3.5649493574615367,
+    "score": 3.5649493574615367,
+    "deep": 3.159484249353372,
+    "learning": 2.8718021769015913,
+    "apprentissage": 2.8718021769015913,
+    "profond": 3.5649493574615367,
+    "réseaux": 2.3121863889661687,
+    "neurones": 2.6486586255873816,
+    "plusieurs": 3.5649493574615367,
+    "couches": 3.159484249353372,
+    "apprendre": 2.6486586255873816,
+    "représentations": 3.5649493574615367,
+    "hiérarchiques": 3.5649493574615367,
+    "cnn": 3.159484249353372,
+    "utilisés": 3.5649493574615367,
+    "vision": 2.8718021769015913,
+    "ordinateur": 2.6486586255873816,
+    "rnn": 3.5649493574615367,
+    "lstm": 3.5649493574615367,
+    "traitent": 3.5649493574615367,
+    "séquences": 3.5649493574615367,
+    "texte": 3.159484249353372,
+    "transformers": 3.5649493574615367,
+    "ont": 3.159484249353372,
+    "révolutionné": 3.5649493574615367,
+    "traitement": 2.466337068793427,
+    "langage": 2.6486586255873816,
+    "naturel": 2.8718021769015913,
+    "gpt": 3.159484249353372,
+    "bert": 3.159484249353372,
+    "autres": 3.5649493574615367,
+    "grands": 3.159484249353372,
+    "basés": 3.5649493574615367,
+    "architecture": 3.5649493574615367,
+    "intelligence": 2.6486586255873816,
+    "artificielle": 2.6486586255873816,
+    "domaine": 2.6486586255873816,
+    "informatique": 2.466337068793427,
+    "vise": 3.159484249353372,
+    "créer": 2.8718021769015913,
+    "capables": 3.159484249353372,
+    "simuler": 3.159484249353372,
+    "humaine": 3.159484249353372,
+    "branches": 3.5649493574615367,
+    "automatique": 2.8718021769015913,
+    "robotique": 3.159484249353372,
+    "artificiels": 3.159484249353372,
+    "inspirent": 3.159484249353372,
+    "cerveau": 3.159484249353372,
+    "humain": 3.159484249353372,
+    "partir": 3.159484249353372,
+    "nombreux": 3.159484249353372,
+    "domaines": 3.159484249353372,
+    "médecine": 3.5649493574615367,
+    "transports": 3.159484249353372,
+    "éducation": 3.159484249353372,
+    "objets": 3.159484249353372,
+    "iot": 3.5649493574615367,
+    "connecte": 3.5649493574615367,
+    "appareils": 3.5649493574615367,
+    "physiques": 3.5649493574615367,
+    "capteurs": 3.5649493574615367,
+    "collectent": 3.5649493574615367,
+    "environnement": 3.5649493574615367,
+    "protocoles": 3.5649493574615367,
+    "mqtt": 3.5649493574615367,
+    "coap": 3.5649493574615367,
+    "adaptés": 3.5649493574615367,
+    "contraints": 3.5649493574615367,
+    "maison": 3.5649493574615367,
+    "intelligente": 3.5649493574615367,
+    "automatisation": 3.159484249353372,
+    "edge": 3.5649493574615367,
+    "traite": 3.5649493574615367,
+    "près": 3.5649493574615367,
+    "source": 3.5649493574615367,
+    "sécurité": 2.3121863889661687,
+    "défi": 3.5649493574615367,
+    "majeur": 3.5649493574615367,
+    "milliards": 3.5649493574615367,
+    "connectés": 3.5649493574615367,
+    "machine": 3.159484249353372,
+    "branche": 3.5649493574615367,
+    "machines": 2.3121863889661687,
+    "explicitement": 3.5649493574615367,
+    "programmées": 3.5649493574615367,
+    "supervisés": 3.5649493574615367,
+    "étiquetées": 3.5649493574615367,
+    "entraîner": 3.5649493574615367,
+    "découvrent": 3.5649493574615367,
+    "cachés": 3.5649493574615367,
+    "forêts": 3.5649493574615367,
+    "aléatoires": 3.5649493574615367,
+    "svm": 3.5649493574615367,
+    "exemples": 3.5649493574615367,
+    "populaires": 3.159484249353372,
+    "python": 3.5649493574615367,
+    "polyvalent": 3.5649493574615367,
+    "facile": 3.5649493574615367,
+    "largement": 3.5649493574615367,
+    "utilisé": 3.5649493574615367,
+    "développement": 2.466337068793427,
+    "web": 3.159484249353372,
+    "bibliothèques": 3.5649493574615367,
+    "numpy": 3.5649493574615367,
+    "pandas": 3.5649493574615367,
+    "scikit": 3.5649493574615367,
+    "learn": 3.5649493574615367,
+    "essentielles": 3.5649493574615367,
+    "analyse": 2.8718021769015913,
+    "flask": 3.5649493574615367,
+    "django": 3.5649493574615367,
+    "permettent": 2.6486586255873816,
+    "indentation": 3.5649493574615367,
+    "structurer": 3.5649493574615367,
+    "code": 2.8718021769015913,
+    "listes": 3.5649493574615367,
+    "dictionnaires": 3.5649493574615367,
+    "tuples": 3.5649493574615367,
+    "base": 2.8718021769015913,
+    "communication": 3.159484249353372,
+    "ordinateurs": 3.159484249353372,
+    "modèle": 3.159484249353372,
+    "osi": 3.5649493574615367,
+    "définit": 3.159484249353372,
+    "réseau": 3.5649493574615367,
+    "protocole": 3.5649493574615367,
+    "tcp": 3.5649493574615367,
+    "adresses": 3.5649493574615367,
+    "identifient": 3.159484249353372,
+    "dns": 3.5649493574615367,
+    "traduit": 3.5649493574615367,
+    "noms": 3.5649493574615367,
+    "routeurs": 3.5649493574615367,
+    "dirigent": 3.5649493574615367,
+    "trafic": 3.5649493574615367,
+    "comprend": 3.5649493574615367,
+    "pare": 3.5649493574615367,
+    "feux": 3.5649493574615367,
+    "vpn": 3.5649493574615367,
+    "chiffrement": 3.159484249353372,
+    "protège": 3.159484249353372,
+    "contre": 2.8718021769015913,
+    "menaces": 3.159484249353372,
+    "confidentielles": 3.5649493574615367,
+    "attaques": 3.159484249353372,
+    "courantes": 3.5649493574615367,
+    "phishing": 3.159484249353372,
+    "ransomwares": 3.159484249353372,
+    "injections": 3.5649493574615367,
+    "authentification": 3.5649493574615367,
+    "deux": 3.5649493574615367,
+    "facteurs": 3.5649493574615367,
+    "comptes": 3.5649493574615367,
+    "audits": 3.5649493574615367,
+    "vulnérabilités": 3.5649493574615367,
+    "cryptographie": 3.159484249353372,
+    "asymétrique": 3.5649493574615367,
+    "paires": 3.5649493574615367,
+    "clés": 3.159484249353372,
+    "publique": 3.5649493574615367,
+    "privée": 3.5649493574615367,
+    "système": 3.5649493574615367,
+    "exploitation": 3.5649493574615367,
+    "gère": 3.5649493574615367,
+    "matérielles": 3.5649493574615367,
+    "logicielles": 3.5649493574615367,
+    "linux": 3.5649493574615367,
+    "windows": 3.5649493574615367,
+    "macos": 3.5649493574615367,
+    "gestion": 3.5649493574615367,
+    "processus": 3.5649493574615367,
+    "simultanée": 3.5649493574615367,
+    "programmes": 3.5649493574615367,
+    "alloue": 3.5649493574615367,
+    "libère": 3.5649493574615367,
+    "ram": 3.5649493574615367,
+    "fichiers": 3.5649493574615367,
+    "organise": 3.5649493574615367,
+    "disque": 3.5649493574615367,
+    "pilotes": 3.5649493574615367,
+    "matériel": 3.5649493574615367,
+    "nlp": 3.5649493574615367,
+    "générer": 3.5649493574615367,
+    "tokenisation": 3.5649493574615367,
+    "divise": 3.5649493574615367,
+    "unités": 3.5649493574615367,
+    "lemmatisation": 3.5649493574615367,
+    "stemming": 3.5649493574615367,
+    "normalisent": 3.5649493574615367,
+    "mots": 3.5649493574615367,
+    "langue": 3.5649493574615367,
+    "transformé": 3.5649493574615367,
+    "traduction": 3.5649493574615367,
+    "sentiment": 3.5649493574615367,
+    "génération": 3.5649493574615367,
+    "embeddings": 3.5649493574615367,
+    "représentent": 3.5649493574615367,
+    "vecteurs": 3.5649493574615367,
+    "interpréter": 3.5649493574615367,
+    "images": 3.159484249353372,
+    "convolutifs": 3.5649493574615367,
+    "reconnaissance": 3.5649493574615367,
+    "détection": 3.5649493574615367,
+    "localise": 3.5649493574615367,
+    "classifie": 3.5649493574615367,
+    "image": 3.5649493574615367,
+    "segmentation": 3.5649493574615367,
+    "sémantique": 3.5649493574615367,
+    "attribue": 3.5649493574615367,
+    "classe": 3.5649493574615367,
+    "chaque": 3.5649493574615367,
+    "pixel": 3.5649493574615367,
+    "opencv": 3.5649493574615367,
+    "bibliothèque": 3.5649493574615367,
+    "populaire": 3.5649493574615367,
+    "gans": 3.5649493574615367,
+    "génèrent": 3.5649493574615367,
+    "réalistes": 3.5649493574615367,
+    "méthodes": 3.5649493574615367,
+    "agiles": 3.5649493574615367,
+    "favorisent": 3.5649493574615367,
+    "collaboration": 3.5649493574615367,
+    "logiciel": 3.159484249353372,
+    "scrum": 3.5649493574615367,
+    "sprints": 3.5649493574615367,
+    "semaines": 3.5649493574615367,
+    "cérémonies": 3.5649493574615367,
+    "régulières": 3.5649493574615367,
+    "détails": 1.8602012652231115,
+    "kanban": 3.5649493574615367,
+    "visualise": 3.5649493574615367,
+    "flux": 3.5649493574615367,
+    "tableau": 3.5649493574615367,
+    "extreme": 3.5649493574615367,
+    "programming": 3.5649493574615367,
+    "met": 3.5649493574615367,
+    "accent": 3.5649493574615367,
+    "bonnes": 3.5649493574615367,
+    "pratiques": 3.5649493574615367,
+    "manifeste": 3.5649493574615367,
+    "agile": 3.5649493574615367,
+    "valeurs": 3.5649493574615367,
+    "principes": 3.159484249353372,
+    "big": 3.5649493574615367,
+    "data": 3.5649493574615367,
+    "analytics": 3.5649493574615367,
+    "désigne": 3.5649493574615367,
+    "ensembles": 3.5649493574615367,
+    "trop": 3.5649493574615367,
+    "traités": 3.5649493574615367,
+    "outils": 3.159484249353372,
+    "traditionnels": 3.5649493574615367,
+    "hadoop": 3.5649493574615367,
+    "spark": 3.5649493574615367,
+    "frameworks": 3.159484249353372,
+    "volume": 3.5649493574615367,
+    "vitesse": 3.5649493574615367,
+    "variété": 3.5649493574615367,
+    "véracité": 3.5649493574615367,
+    "valeur": 3.5649493574615367,
+    "entrepôts": 3.5649493574615367,
+    "snowflake": 3.5649493574615367,
+    "bigquery": 3.5649493574615367,
+    "cybersécurité": 3.5649493574615367,
+    "malveillantes": 3.5649493574615367,
+    "malwares": 3.5649493574615367,
+    "ddos": 3.5649493574615367,
+    "certifications": 3.5649493574615367,
+    "cissp": 3.5649493574615367,
+    "ceh": 3.5649493574615367,
+    "valident": 3.5649493574615367,
+    "compétences": 3.5649493574615367,
+    "zero": 3.5649493574615367,
+    "trust": 3.5649493574615367,
+    "confiance": 3.5649493574615367,
+    "aucun": 3.5649493574615367,
+    "acteur": 3.5649493574615367,
+    "défaut": 3.5649493574615367,
+    "devops": 3.5649493574615367,
+    "culture": 3.5649493574615367,
+    "rapproche": 3.5649493574615367,
+    "opérations": 3.5649493574615367,
+    "intégration": 3.159484249353372,
+    "continue": 3.5649493574615367,
+    "continu": 3.5649493574615367,
+    "tests": 3.159484249353372,
+    "déploiements": 3.5649493574615367,
+    "jenkins": 3.5649493574615367,
+    "gitlab": 3.5649493574615367,
+    "github": 3.5649493574615367,
+    "actions": 3.5649493574615367,
+    "conteneurisées": 3.5649493574615367,
+    "gérer": 3.5649493574615367,
+    "génie": 3.5649493574615367,
+    "applique": 3.5649493574615367,
+    "ingénierie": 3.5649493574615367,
+    "logiciels": 3.5649493574615367,
+    "design": 3.5649493574615367,
+    "solutions": 3.5649493574615367,
+    "réutilisables": 3.5649493574615367,
+    "problèmes": 3.159484249353372,
+    "courants": 3.5649493574615367,
+    "solid": 3.5649493574615367,
+    "ensemble": 3.5649493574615367,
+    "orienté": 3.5649493574615367,
+    "objet": 3.5649493574615367,
+    "maintenable": 3.5649493574615367,
+    "unitaires": 3.5649493574615367,
+    "bout": 3.5649493574615367,
+    "qualité": 3.5649493574615367,
+    "uml": 3.5649493574615367,
+    "modéliser": 3.5649493574615367,
+    "transforme": 3.5649493574615367,
+    "secteur": 3.5649493574615367,
+    "diagnostic": 3.5649493574615367,
+    "analysent": 3.5649493574615367,
+    "médicales": 3.5649493574615367,
+    "précision": 3.5649493574615367,
+    "comparable": 3.5649493574615367,
+    "médecins": 3.5649493574615367,
+    "anticipent": 3.5649493574615367,
+    "risques": 3.5649493574615367,
+    "maladies": 3.5649493574615367,
+    "robots": 3.159484249353372,
+    "chirurgicaux": 3.5649493574615367,
+    "assistent": 3.5649493574615367,
+    "chirurgiens": 3.5649493574615367,
+    "découverte": 3.5649493574615367,
+    "médicaments": 3.5649493574615367,
+    "accélérée": 3.5649493574615367,
+    "introduction": 3.5649493574615367,
+    "loisirs": 3.5649493574615367,
+    "quantique": 3.5649493574615367,
+    "exploite": 3.5649493574615367,
+    "phénomènes": 3.5649493574615367,
+    "quantiques": 3.5649493574615367,
+    "superposition": 3.5649493574615367,
+    "intrication": 3.5649493574615367,
+    "qubits": 3.5649493574615367,
+    "peuvent": 3.5649493574615367,
+    "représenter": 3.5649493574615367,
+    "simultanément": 3.5649493574615367,
+    "shor": 3.5649493574615367,
+    "grover": 3.5649493574615367,
+    "avantages": 3.5649493574615367,
+    "exponentiels": 3.5649493574615367,
+    "certains": 3.5649493574615367,
+    "ibm": 3.5649493574615367,
+    "wave": 3.5649493574615367,
+    "développent": 3.5649493574615367,
+    "post": 3.5649493574615367,
+    "prépare": 3.5649493574615367,
+    "ère": 3.5649493574615367,
+    "mécanique": 3.5649493574615367,
+    "électronique": 3.5649493574615367,
+    "autonomes": 3.5649493574615367,
+    "industriels": 3.5649493574615367,
+    "chaînes": 3.5649493574615367,
+    "production": 3.5649493574615367,
+    "ros": 3.5649493574615367,
+    "robot": 3.5649493574615367,
+    "operating": 3.5649493574615367,
+    "system": 3.5649493574615367,
+    "framework": 3.5649493574615367,
+    "standard": 3.5649493574615367,
+    "collaborative": 3.5649493574615367,
+    "travailler": 3.5649493574615367,
+    "côtés": 3.5649493574615367,
+    "humains": 3.5649493574615367,
+    "toute": 3.5649493574615367,
+    "moderne": 3.5649493574615367,
+    "html": 3.5649493574615367,
+    "css": 3.5649493574615367,
+    "javascript": 3.5649493574615367,
+    "react": 3.5649493574615367,
+    "vue": 3.5649493574615367,
+    "angular": 3.5649493574615367,
+    "création": 3.5649493574615367,
+    "interfaces": 3.5649493574615367,
+    "utilisateur": 3.5649493574615367,
+    "réactives": 3.5649493574615367,
+    "performantes": 3.5649493574615367,
+    "node": 3.5649493574615367,
+    "côté": 3.5649493574615367,
+    "serveur": 3.5649493574615367,
+    "rest": 3.5649493574615367,
+    "graphql": 3.5649493574615367,
+    "approches": 3.5649493574615367,
+    "api": 3.5649493574615367,
+    "inclut": 3.5649493574615367,
+    "https": 3.5649493574615367,
+    "cors": 3.5649493574615367,
+    "protection": 3.5649493574615367,
+    "xss": 3.5649493574615367,
+    "csrf": 3.5649493574615367
+  },
+  "documents": {
+    "0": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\txt\\algorithmique.txt",
+      "nom": "algorithmique.txt",
+      "type": "TXT",
+      "nb_tokens": 36,
+      "tf": {
+        "algorithmique": 0.3333333333333333,
+        "étude": 0.3333333333333333,
+        "algorithmes": 0.6666666666666666,
+        "efficacité": 0.3333333333333333,
+        "complexité": 0.6666666666666666,
+        "temporelle": 0.3333333333333333,
+        "mesure": 0.6666666666666666,
+        "temps": 0.3333333333333333,
+        "exécution": 0.3333333333333333,
+        "fonction": 0.3333333333333333,
+        "taille": 0.3333333333333333,
+        "données": 0.6666666666666666,
+        "spatiale": 0.3333333333333333,
+        "mémoire": 0.3333333333333333,
+        "utilisée": 0.3333333333333333,
+        "tri": 1.0,
+        "rapide": 0.3333333333333333,
+        "fusion": 0.3333333333333333,
+        "sont": 0.6666666666666666,
+        "fondamentaux": 0.3333333333333333,
+        "recherche": 0.3333333333333333,
+        "binaire": 0.3333333333333333,
+        "exemple": 0.3333333333333333,
+        "algorithme": 0.3333333333333333,
+        "efficace": 0.3333333333333333,
+        "graphes": 0.3333333333333333,
+        "arbres": 0.3333333333333333,
+        "structures": 0.3333333333333333,
+        "importantes": 0.3333333333333333
+      }
+    },
+    "1": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\txt\\base_de_donnees.txt",
+      "nom": "base_de_donnees.txt",
+      "type": "TXT",
+      "nb_tokens": 35,
+      "tf": {
+        "bases": 0.6,
+        "données": 1.0,
+        "sont": 0.2,
+        "systèmes": 0.2,
+        "organisés": 0.2,
+        "stocker": 0.2,
+        "récupérer": 0.2,
+        "informations": 0.2,
+        "relationnelles": 0.2,
+        "utilisent": 0.2,
+        "sql": 0.2,
+        "tables": 0.2,
+        "liées": 0.2,
+        "nosql": 0.2,
+        "mongodb": 0.2,
+        "redis": 0.2,
+        "cassandra": 0.2,
+        "offrent": 0.2,
+        "flexibilité": 0.2,
+        "non": 0.2,
+        "structurées": 0.2,
+        "indexation": 0.2,
+        "améliore": 0.2,
+        "performances": 0.2,
+        "requêtes": 0.2,
+        "transactions": 0.2,
+        "acid": 0.2,
+        "garantissent": 0.2,
+        "cohérence": 0.2
+      }
+    },
+    "2": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\txt\\blockchain.txt",
+      "nom": "blockchain.txt",
+      "type": "TXT",
+      "nb_tokens": 34,
+      "tf": {
+        "blockchain": 0.6666666666666666,
+        "technologie": 0.3333333333333333,
+        "registre": 0.3333333333333333,
+        "distribué": 0.3333333333333333,
+        "immuable": 0.3333333333333333,
+        "transactions": 0.3333333333333333,
+        "sont": 1.0,
+        "regroupées": 0.3333333333333333,
+        "blocs": 0.3333333333333333,
+        "liés": 0.3333333333333333,
+        "cryptographiquement": 0.3333333333333333,
+        "bitcoin": 0.3333333333333333,
+        "ethereum": 0.3333333333333333,
+        "principales": 0.3333333333333333,
+        "cryptomonnaies": 0.3333333333333333,
+        "contrats": 0.3333333333333333,
+        "intelligents": 0.3333333333333333,
+        "automatisent": 0.3333333333333333,
+        "accords": 0.3333333333333333,
+        "intermédiaire": 0.3333333333333333,
+        "preuve": 0.6666666666666666,
+        "travail": 0.3333333333333333,
+        "enjeu": 0.3333333333333333,
+        "mécanismes": 0.3333333333333333,
+        "consensus": 0.3333333333333333,
+        "utilisée": 0.3333333333333333,
+        "finance": 0.3333333333333333,
+        "supply": 0.3333333333333333,
+        "chain": 0.3333333333333333,
+        "santé": 0.3333333333333333
+      }
+    },
+    "3": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\txt\\cloud_computing.txt",
+      "nom": "cloud_computing.txt",
+      "type": "TXT",
+      "nb_tokens": 38,
+      "tf": {
+        "cloud": 1.0,
+        "computing": 0.3333333333333333,
+        "offre": 0.3333333333333333,
+        "ressources": 0.6666666666666666,
+        "informatiques": 0.3333333333333333,
+        "demande": 0.3333333333333333,
+        "via": 0.3333333333333333,
+        "internet": 0.3333333333333333,
+        "aws": 0.3333333333333333,
+        "azure": 0.3333333333333333,
+        "google": 0.3333333333333333,
+        "sont": 0.3333333333333333,
+        "principaux": 0.3333333333333333,
+        "fournisseurs": 0.3333333333333333,
+        "modèles": 0.3333333333333333,
+        "incluent": 0.3333333333333333,
+        "iaas": 0.3333333333333333,
+        "paas": 0.3333333333333333,
+        "saas": 0.3333333333333333,
+        "virtualisation": 0.3333333333333333,
+        "permet": 0.3333333333333333,
+        "isolation": 0.3333333333333333,
+        "conteneurs": 0.6666666666666666,
+        "docker": 0.3333333333333333,
+        "facilitent": 0.3333333333333333,
+        "déploiement": 0.3333333333333333,
+        "applications": 0.3333333333333333,
+        "kubernetes": 0.3333333333333333,
+        "orchestre": 0.3333333333333333,
+        "grande": 0.3333333333333333,
+        "échelle": 0.3333333333333333,
+        "réduit": 0.3333333333333333,
+        "coûts": 0.3333333333333333,
+        "infrastructure": 0.3333333333333333
+      }
+    },
+    "4": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\txt\\data_science.txt",
+      "nom": "data_science.txt",
+      "type": "TXT",
+      "nb_tokens": 34,
+      "tf": {
+        "science": 0.25,
+        "données": 1.0,
+        "combine": 0.25,
+        "statistiques": 0.25,
+        "programmation": 0.25,
+        "expertise": 0.25,
+        "métier": 0.25,
+        "exploration": 0.25,
+        "eda": 0.25,
+        "révèle": 0.25,
+        "patterns": 0.25,
+        "anomalies": 0.25,
+        "visualisation": 0.25,
+        "matplotlib": 0.25,
+        "seaborn": 0.25,
+        "aide": 0.25,
+        "comprendre": 0.25,
+        "préparation": 0.25,
+        "représente": 0.25,
+        "travail": 0.25,
+        "modèles": 0.5,
+        "prédictifs": 0.25,
+        "utilisent": 0.25,
+        "caractéristiques": 0.25,
+        "prédictions": 0.25,
+        "évaluation": 0.25,
+        "utilise": 0.25,
+        "métriques": 0.25,
+        "accuracy": 0.25,
+        "score": 0.25
+      }
+    },
+    "5": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\txt\\deep_learning.txt",
+      "nom": "deep_learning.txt",
+      "type": "TXT",
+      "nb_tokens": 38,
+      "tf": {
+        "deep": 0.5,
+        "learning": 0.5,
+        "apprentissage": 0.5,
+        "profond": 0.5,
+        "utilise": 0.5,
+        "réseaux": 0.5,
+        "neurones": 0.5,
+        "plusieurs": 0.5,
+        "couches": 0.5,
+        "apprendre": 0.5,
+        "représentations": 0.5,
+        "hiérarchiques": 0.5,
+        "données": 0.5,
+        "cnn": 0.5,
+        "sont": 1.0,
+        "utilisés": 0.5,
+        "vision": 0.5,
+        "ordinateur": 0.5,
+        "rnn": 0.5,
+        "lstm": 0.5,
+        "traitent": 0.5,
+        "séquences": 0.5,
+        "texte": 0.5,
+        "transformers": 0.5,
+        "ont": 0.5,
+        "révolutionné": 0.5,
+        "traitement": 0.5,
+        "langage": 1.0,
+        "naturel": 0.5,
+        "gpt": 0.5,
+        "bert": 0.5,
+        "autres": 0.5,
+        "grands": 0.5,
+        "modèles": 0.5,
+        "basés": 0.5,
+        "architecture": 0.5
+      }
+    },
+    "6": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\txt\\intelligence_artificielle.txt",
+      "nom": "intelligence_artificielle.txt",
+      "type": "TXT",
+      "nb_tokens": 38,
+      "tf": {
+        "intelligence": 1.0,
+        "artificielle": 0.5,
+        "domaine": 0.5,
+        "informatique": 0.5,
+        "vise": 0.5,
+        "créer": 0.5,
+        "systèmes": 0.5,
+        "capables": 0.5,
+        "simuler": 0.5,
+        "humaine": 0.5,
+        "principales": 0.5,
+        "branches": 0.5,
+        "incluent": 0.5,
+        "apprentissage": 0.5,
+        "automatique": 0.5,
+        "traitement": 0.5,
+        "langage": 0.5,
+        "naturel": 0.5,
+        "vision": 0.5,
+        "ordinateur": 0.5,
+        "robotique": 0.5,
+        "réseaux": 0.5,
+        "neurones": 0.5,
+        "artificiels": 0.5,
+        "inspirent": 0.5,
+        "cerveau": 0.5,
+        "humain": 0.5,
+        "apprendre": 0.5,
+        "partir": 0.5,
+        "données": 0.5,
+        "utilisée": 0.5,
+        "nombreux": 0.5,
+        "domaines": 0.5,
+        "médecine": 0.5,
+        "transports": 0.5,
+        "finance": 0.5,
+        "éducation": 0.5
+      }
+    },
+    "7": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\txt\\internet_objets.txt",
+      "nom": "internet_objets.txt",
+      "type": "TXT",
+      "nb_tokens": 37,
+      "tf": {
+        "internet": 0.5,
+        "objets": 0.25,
+        "iot": 0.75,
+        "connecte": 0.25,
+        "appareils": 1.0,
+        "physiques": 0.25,
+        "capteurs": 0.25,
+        "collectent": 0.25,
+        "données": 0.5,
+        "environnement": 0.25,
+        "protocoles": 0.25,
+        "mqtt": 0.25,
+        "coap": 0.25,
+        "sont": 0.25,
+        "adaptés": 0.25,
+        "contraints": 0.25,
+        "maison": 0.25,
+        "intelligente": 0.25,
+        "utilise": 0.25,
+        "automatisation": 0.25,
+        "edge": 0.25,
+        "computing": 0.25,
+        "traite": 0.25,
+        "près": 0.25,
+        "source": 0.25,
+        "sécurité": 0.25,
+        "défi": 0.25,
+        "majeur": 0.25,
+        "milliards": 0.25,
+        "connectés": 0.25
+      }
+    },
+    "8": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\txt\\machine_learning.txt",
+      "nom": "machine_learning.txt",
+      "type": "TXT",
+      "nb_tokens": 37,
+      "tf": {
+        "machine": 0.3333333333333333,
+        "learning": 0.3333333333333333,
+        "apprentissage": 0.3333333333333333,
+        "automatique": 0.3333333333333333,
+        "branche": 0.3333333333333333,
+        "intelligence": 0.3333333333333333,
+        "artificielle": 0.3333333333333333,
+        "permet": 0.3333333333333333,
+        "machines": 0.3333333333333333,
+        "apprendre": 0.3333333333333333,
+        "partir": 0.3333333333333333,
+        "données": 1.0,
+        "explicitement": 0.3333333333333333,
+        "programmées": 0.3333333333333333,
+        "algorithmes": 1.0,
+        "supervisés": 0.6666666666666666,
+        "utilisent": 0.3333333333333333,
+        "étiquetées": 0.3333333333333333,
+        "entraîner": 0.3333333333333333,
+        "modèles": 0.3333333333333333,
+        "non": 0.3333333333333333,
+        "découvrent": 0.3333333333333333,
+        "patterns": 0.3333333333333333,
+        "cachés": 0.3333333333333333,
+        "forêts": 0.3333333333333333,
+        "aléatoires": 0.3333333333333333,
+        "svm": 0.3333333333333333,
+        "réseaux": 0.3333333333333333,
+        "neurones": 0.3333333333333333,
+        "sont": 0.3333333333333333,
+        "exemples": 0.3333333333333333,
+        "populaires": 0.3333333333333333
+      }
+    },
+    "9": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\txt\\programmation_python.txt",
+      "nom": "programmation_python.txt",
+      "type": "TXT",
+      "nb_tokens": 38,
+      "tf": {
+        "python": 0.6666666666666666,
+        "langage": 0.3333333333333333,
+        "programmation": 0.3333333333333333,
+        "polyvalent": 0.3333333333333333,
+        "facile": 0.3333333333333333,
+        "apprendre": 0.3333333333333333,
+        "largement": 0.3333333333333333,
+        "utilisé": 0.3333333333333333,
+        "science": 0.3333333333333333,
+        "données": 1.0,
+        "développement": 0.6666666666666666,
+        "web": 0.6666666666666666,
+        "bibliothèques": 0.3333333333333333,
+        "numpy": 0.3333333333333333,
+        "pandas": 0.3333333333333333,
+        "scikit": 0.3333333333333333,
+        "learn": 0.3333333333333333,
+        "sont": 0.6666666666666666,
+        "essentielles": 0.3333333333333333,
+        "analyse": 0.3333333333333333,
+        "flask": 0.3333333333333333,
+        "django": 0.3333333333333333,
+        "permettent": 0.3333333333333333,
+        "utilise": 0.3333333333333333,
+        "indentation": 0.3333333333333333,
+        "structurer": 0.3333333333333333,
+        "code": 0.3333333333333333,
+        "listes": 0.3333333333333333,
+        "dictionnaires": 0.3333333333333333,
+        "tuples": 0.3333333333333333,
+        "structures": 0.3333333333333333,
+        "base": 0.3333333333333333
+      }
+    },
+    "10": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\txt\\reseaux_informatiques.txt",
+      "nom": "reseaux_informatiques.txt",
+      "type": "TXT",
+      "nb_tokens": 34,
+      "tf": {
+        "réseaux": 0.25,
+        "informatiques": 0.25,
+        "permettent": 0.25,
+        "communication": 0.25,
+        "ordinateurs": 0.25,
+        "modèle": 0.25,
+        "osi": 0.25,
+        "définit": 0.25,
+        "couches": 0.25,
+        "réseau": 1.0,
+        "protocole": 0.25,
+        "tcp": 0.25,
+        "base": 0.25,
+        "internet": 0.25,
+        "adresses": 0.5,
+        "identifient": 0.25,
+        "machines": 0.25,
+        "dns": 0.25,
+        "traduit": 0.25,
+        "noms": 0.25,
+        "domaine": 0.25,
+        "routeurs": 0.25,
+        "dirigent": 0.25,
+        "trafic": 0.25,
+        "sécurité": 0.25,
+        "comprend": 0.25,
+        "pare": 0.25,
+        "feux": 0.25,
+        "vpn": 0.25,
+        "chiffrement": 0.25
+      }
+    },
+    "11": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\txt\\securite_informatique.txt",
+      "nom": "securite_informatique.txt",
+      "type": "TXT",
+      "nb_tokens": 34,
+      "tf": {
+        "sécurité": 1.0,
+        "informatique": 0.3333333333333333,
+        "protège": 0.6666666666666666,
+        "systèmes": 0.3333333333333333,
+        "contre": 0.3333333333333333,
+        "menaces": 0.3333333333333333,
+        "chiffrement": 0.3333333333333333,
+        "données": 0.3333333333333333,
+        "confidentielles": 0.3333333333333333,
+        "attaques": 0.3333333333333333,
+        "courantes": 0.3333333333333333,
+        "incluent": 0.3333333333333333,
+        "phishing": 0.3333333333333333,
+        "ransomwares": 0.3333333333333333,
+        "injections": 0.3333333333333333,
+        "sql": 0.3333333333333333,
+        "authentification": 0.3333333333333333,
+        "deux": 0.3333333333333333,
+        "facteurs": 0.3333333333333333,
+        "améliore": 0.3333333333333333,
+        "comptes": 0.3333333333333333,
+        "audits": 0.3333333333333333,
+        "identifient": 0.3333333333333333,
+        "vulnérabilités": 0.3333333333333333,
+        "cryptographie": 0.3333333333333333,
+        "asymétrique": 0.3333333333333333,
+        "utilise": 0.3333333333333333,
+        "paires": 0.3333333333333333,
+        "clés": 0.3333333333333333,
+        "publique": 0.3333333333333333,
+        "privée": 0.3333333333333333
+      }
+    },
+    "12": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\txt\\systemes_exploitation.txt",
+      "nom": "systemes_exploitation.txt",
+      "type": "TXT",
+      "nb_tokens": 33,
+      "tf": {
+        "système": 1.0,
+        "exploitation": 0.5,
+        "gère": 0.5,
+        "ressources": 0.5,
+        "matérielles": 0.5,
+        "logicielles": 0.5,
+        "ordinateur": 0.5,
+        "linux": 0.5,
+        "windows": 0.5,
+        "macos": 0.5,
+        "sont": 0.5,
+        "principaux": 0.5,
+        "systèmes": 0.5,
+        "gestion": 1.0,
+        "processus": 0.5,
+        "permet": 0.5,
+        "exécution": 0.5,
+        "simultanée": 0.5,
+        "programmes": 0.5,
+        "mémoire": 0.5,
+        "alloue": 0.5,
+        "libère": 0.5,
+        "ram": 0.5,
+        "fichiers": 0.5,
+        "organise": 0.5,
+        "données": 0.5,
+        "disque": 0.5,
+        "pilotes": 0.5,
+        "permettent": 0.5,
+        "communication": 0.5,
+        "matériel": 0.5
+      }
+    },
+    "13": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\txt\\traitement_langage.txt",
+      "nom": "traitement_langage.txt",
+      "type": "TXT",
+      "nb_tokens": 38,
+      "tf": {
+        "traitement": 0.3333333333333333,
+        "automatique": 0.6666666666666666,
+        "langage": 0.3333333333333333,
+        "naturel": 0.3333333333333333,
+        "nlp": 0.3333333333333333,
+        "permet": 0.3333333333333333,
+        "machines": 0.3333333333333333,
+        "comprendre": 0.3333333333333333,
+        "générer": 0.3333333333333333,
+        "texte": 1.0,
+        "tokenisation": 0.3333333333333333,
+        "divise": 0.3333333333333333,
+        "unités": 0.3333333333333333,
+        "lemmatisation": 0.3333333333333333,
+        "stemming": 0.3333333333333333,
+        "normalisent": 0.3333333333333333,
+        "mots": 0.6666666666666666,
+        "modèles": 0.3333333333333333,
+        "langue": 0.3333333333333333,
+        "bert": 0.3333333333333333,
+        "gpt": 0.3333333333333333,
+        "ont": 0.3333333333333333,
+        "transformé": 0.3333333333333333,
+        "domaine": 0.3333333333333333,
+        "traduction": 0.3333333333333333,
+        "analyse": 0.3333333333333333,
+        "sentiment": 0.3333333333333333,
+        "génération": 0.3333333333333333,
+        "sont": 0.3333333333333333,
+        "applications": 0.3333333333333333,
+        "clés": 0.3333333333333333,
+        "embeddings": 0.3333333333333333,
+        "représentent": 0.3333333333333333,
+        "vecteurs": 0.3333333333333333
+      }
+    },
+    "14": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\txt\\vision_ordinateur.txt",
+      "nom": "vision_ordinateur.txt",
+      "type": "TXT",
+      "nb_tokens": 34,
+      "tf": {
+        "vision": 0.25,
+        "ordinateur": 0.25,
+        "permet": 0.25,
+        "machines": 0.25,
+        "interpréter": 0.25,
+        "images": 1.0,
+        "réseaux": 0.25,
+        "convolutifs": 0.25,
+        "cnn": 0.25,
+        "sont": 0.25,
+        "base": 0.25,
+        "reconnaissance": 0.25,
+        "détection": 0.25,
+        "objets": 0.5,
+        "localise": 0.25,
+        "classifie": 0.25,
+        "image": 0.25,
+        "segmentation": 0.25,
+        "sémantique": 0.25,
+        "attribue": 0.25,
+        "classe": 0.25,
+        "chaque": 0.25,
+        "pixel": 0.25,
+        "opencv": 0.25,
+        "bibliothèque": 0.25,
+        "populaire": 0.25,
+        "traitement": 0.25,
+        "gans": 0.25,
+        "génèrent": 0.25,
+        "réalistes": 0.25
+      }
+    },
+    "15": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\html\\agile.html",
+      "nom": "agile.html",
+      "type": "HTML",
+      "nb_tokens": 35,
+      "tf": {
+        "méthodes": 1.0,
+        "agiles": 1.0,
+        "favorisent": 0.3333333333333333,
+        "flexibilité": 0.3333333333333333,
+        "collaboration": 0.3333333333333333,
+        "développement": 0.6666666666666666,
+        "logiciel": 0.3333333333333333,
+        "scrum": 0.3333333333333333,
+        "utilise": 0.3333333333333333,
+        "sprints": 0.3333333333333333,
+        "semaines": 0.3333333333333333,
+        "cérémonies": 0.3333333333333333,
+        "régulières": 0.3333333333333333,
+        "détails": 0.3333333333333333,
+        "kanban": 0.3333333333333333,
+        "visualise": 0.3333333333333333,
+        "flux": 0.3333333333333333,
+        "travail": 0.3333333333333333,
+        "tableau": 0.3333333333333333,
+        "extreme": 0.3333333333333333,
+        "programming": 0.3333333333333333,
+        "met": 0.3333333333333333,
+        "accent": 0.3333333333333333,
+        "bonnes": 0.3333333333333333,
+        "pratiques": 0.3333333333333333,
+        "manifeste": 0.3333333333333333,
+        "agile": 0.3333333333333333,
+        "définit": 0.3333333333333333,
+        "valeurs": 0.3333333333333333,
+        "principes": 0.3333333333333333
+      }
+    },
+    "16": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\html\\big_data.html",
+      "nom": "big_data.html",
+      "type": "HTML",
+      "nb_tokens": 39,
+      "tf": {
+        "big": 1.0,
+        "data": 1.0,
+        "analytics": 0.5,
+        "désigne": 0.25,
+        "ensembles": 0.25,
+        "données": 0.5,
+        "trop": 0.25,
+        "grands": 0.25,
+        "traités": 0.25,
+        "outils": 0.25,
+        "traditionnels": 0.25,
+        "hadoop": 0.25,
+        "spark": 0.25,
+        "sont": 0.5,
+        "frameworks": 0.25,
+        "traitement": 0.25,
+        "distribué": 0.25,
+        "détails": 0.25,
+        "volume": 0.25,
+        "vitesse": 0.25,
+        "variété": 0.25,
+        "véracité": 0.25,
+        "valeur": 0.25,
+        "entrepôts": 0.25,
+        "snowflake": 0.25,
+        "bigquery": 0.25,
+        "permettent": 0.25,
+        "analyse": 0.25,
+        "grande": 0.25,
+        "échelle": 0.25
+      }
+    },
+    "17": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\html\\cybersecurite.html",
+      "nom": "cybersecurite.html",
+      "type": "HTML",
+      "nb_tokens": 32,
+      "tf": {
+        "cybersécurité": 1.0,
+        "protège": 0.3333333333333333,
+        "systèmes": 0.3333333333333333,
+        "informatiques": 0.3333333333333333,
+        "contre": 0.3333333333333333,
+        "attaques": 0.6666666666666666,
+        "malveillantes": 0.3333333333333333,
+        "principales": 0.3333333333333333,
+        "menaces": 0.3333333333333333,
+        "sont": 0.3333333333333333,
+        "malwares": 0.3333333333333333,
+        "phishing": 0.3333333333333333,
+        "ransomwares": 0.3333333333333333,
+        "ddos": 0.3333333333333333,
+        "détails": 0.3333333333333333,
+        "certifications": 0.3333333333333333,
+        "cissp": 0.3333333333333333,
+        "ceh": 0.3333333333333333,
+        "valident": 0.3333333333333333,
+        "compétences": 0.3333333333333333,
+        "sécurité": 0.6666666666666666,
+        "zero": 0.3333333333333333,
+        "trust": 0.3333333333333333,
+        "modèle": 0.3333333333333333,
+        "confiance": 0.3333333333333333,
+        "aucun": 0.3333333333333333,
+        "acteur": 0.3333333333333333,
+        "défaut": 0.3333333333333333
+      }
+    },
+    "18": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\html\\devops.html",
+      "nom": "devops.html",
+      "type": "HTML",
+      "nb_tokens": 35,
+      "tf": {
+        "devops": 1.0,
+        "culture": 0.3333333333333333,
+        "rapproche": 0.3333333333333333,
+        "développement": 0.3333333333333333,
+        "opérations": 0.3333333333333333,
+        "informatiques": 0.3333333333333333,
+        "intégration": 0.3333333333333333,
+        "continue": 0.3333333333333333,
+        "déploiement": 0.6666666666666666,
+        "continu": 0.3333333333333333,
+        "automatisent": 0.3333333333333333,
+        "tests": 0.3333333333333333,
+        "déploiements": 0.3333333333333333,
+        "détails": 0.3333333333333333,
+        "jenkins": 0.3333333333333333,
+        "gitlab": 0.3333333333333333,
+        "github": 0.3333333333333333,
+        "actions": 0.3333333333333333,
+        "sont": 0.3333333333333333,
+        "outils": 0.3333333333333333,
+        "populaires": 0.3333333333333333,
+        "docker": 0.3333333333333333,
+        "kubernetes": 0.3333333333333333,
+        "facilitent": 0.3333333333333333,
+        "applications": 0.3333333333333333,
+        "conteneurisées": 0.3333333333333333,
+        "infrastructure": 0.6666666666666666,
+        "code": 0.6666666666666666,
+        "permet": 0.3333333333333333,
+        "gérer": 0.3333333333333333
+      }
+    },
+    "19": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\html\\genie_logiciel.html",
+      "nom": "genie_logiciel.html",
+      "type": "HTML",
+      "nb_tokens": 38,
+      "tf": {
+        "génie": 1.0,
+        "logiciel": 1.0,
+        "applique": 0.3333333333333333,
+        "principes": 0.6666666666666666,
+        "ingénierie": 0.3333333333333333,
+        "développement": 0.3333333333333333,
+        "logiciels": 0.6666666666666666,
+        "design": 0.3333333333333333,
+        "patterns": 0.3333333333333333,
+        "sont": 0.3333333333333333,
+        "solutions": 0.3333333333333333,
+        "réutilisables": 0.3333333333333333,
+        "problèmes": 0.3333333333333333,
+        "courants": 0.3333333333333333,
+        "détails": 0.3333333333333333,
+        "solid": 0.3333333333333333,
+        "ensemble": 0.3333333333333333,
+        "code": 0.3333333333333333,
+        "orienté": 0.3333333333333333,
+        "objet": 0.3333333333333333,
+        "maintenable": 0.3333333333333333,
+        "tests": 0.3333333333333333,
+        "unitaires": 0.3333333333333333,
+        "intégration": 0.3333333333333333,
+        "bout": 0.6666666666666666,
+        "garantissent": 0.3333333333333333,
+        "qualité": 0.3333333333333333,
+        "uml": 0.3333333333333333,
+        "permet": 0.3333333333333333,
+        "modéliser": 0.3333333333333333,
+        "systèmes": 0.3333333333333333
+      }
+    },
+    "20": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\html\\intelligence_artificielle_sante.html",
+      "nom": "intelligence_artificielle_sante.html",
+      "type": "HTML",
+      "nb_tokens": 28,
+      "tf": {
+        "santé": 1.0,
+        "intelligence": 0.3333333333333333,
+        "artificielle": 0.3333333333333333,
+        "transforme": 0.3333333333333333,
+        "secteur": 0.3333333333333333,
+        "algorithmes": 0.3333333333333333,
+        "diagnostic": 0.3333333333333333,
+        "analysent": 0.3333333333333333,
+        "images": 0.3333333333333333,
+        "médicales": 0.3333333333333333,
+        "précision": 0.3333333333333333,
+        "comparable": 0.3333333333333333,
+        "médecins": 0.3333333333333333,
+        "détails": 0.3333333333333333,
+        "modèles": 0.3333333333333333,
+        "prédictifs": 0.3333333333333333,
+        "anticipent": 0.3333333333333333,
+        "risques": 0.3333333333333333,
+        "maladies": 0.3333333333333333,
+        "robots": 0.3333333333333333,
+        "chirurgicaux": 0.3333333333333333,
+        "assistent": 0.3333333333333333,
+        "chirurgiens": 0.3333333333333333,
+        "découverte": 0.3333333333333333,
+        "médicaments": 0.3333333333333333,
+        "accélérée": 0.3333333333333333
+      }
+    },
+    "21": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\html\\introduction_ia.html",
+      "nom": "introduction_ia.html",
+      "type": "HTML",
+      "nb_tokens": 38,
+      "tf": {
+        "introduction": 0.5,
+        "intelligence": 1.0,
+        "artificielle": 0.75,
+        "domaine": 0.25,
+        "informatique": 0.25,
+        "vise": 0.25,
+        "créer": 0.25,
+        "machines": 0.25,
+        "capables": 0.25,
+        "simuler": 0.25,
+        "humaine": 0.25,
+        "machine": 0.25,
+        "learning": 0.5,
+        "deep": 0.25,
+        "sont": 0.25,
+        "domaines": 0.5,
+        "détails": 0.25,
+        "réseaux": 0.25,
+        "neurones": 0.25,
+        "artificiels": 0.25,
+        "inspirent": 0.25,
+        "cerveau": 0.25,
+        "humain": 0.25,
+        "utilisée": 0.25,
+        "nombreux": 0.25,
+        "santé": 0.25,
+        "transports": 0.25,
+        "finance": 0.25,
+        "éducation": 0.25,
+        "loisirs": 0.25
+      }
+    },
+    "22": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\html\\quantum_computing.html",
+      "nom": "quantum_computing.html",
+      "type": "HTML",
+      "nb_tokens": 36,
+      "tf": {
+        "informatique": 0.6,
+        "quantique": 1.0,
+        "exploite": 0.2,
+        "phénomènes": 0.2,
+        "quantiques": 0.4,
+        "superposition": 0.2,
+        "intrication": 0.2,
+        "qubits": 0.2,
+        "peuvent": 0.2,
+        "représenter": 0.2,
+        "simultanément": 0.2,
+        "détails": 0.2,
+        "algorithmes": 0.2,
+        "shor": 0.2,
+        "grover": 0.2,
+        "offrent": 0.2,
+        "avantages": 0.2,
+        "exponentiels": 0.2,
+        "certains": 0.2,
+        "problèmes": 0.2,
+        "ibm": 0.2,
+        "google": 0.2,
+        "wave": 0.2,
+        "développent": 0.2,
+        "ordinateurs": 0.2,
+        "cryptographie": 0.2,
+        "post": 0.2,
+        "prépare": 0.2,
+        "ère": 0.2
+      }
+    },
+    "23": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\html\\robotique.html",
+      "nom": "robotique.html",
+      "type": "HTML",
+      "nb_tokens": 35,
+      "tf": {
+        "robotique": 1.0,
+        "automatisation": 0.5,
+        "combine": 0.25,
+        "mécanique": 0.25,
+        "électronique": 0.25,
+        "informatique": 0.25,
+        "créer": 0.25,
+        "machines": 0.25,
+        "autonomes": 0.25,
+        "robots": 0.75,
+        "industriels": 0.25,
+        "automatisent": 0.25,
+        "chaînes": 0.25,
+        "production": 0.25,
+        "détails": 0.25,
+        "ros": 0.25,
+        "robot": 0.25,
+        "operating": 0.25,
+        "system": 0.25,
+        "framework": 0.25,
+        "standard": 0.25,
+        "programmation": 0.25,
+        "collaborative": 0.25,
+        "permet": 0.25,
+        "travailler": 0.25,
+        "côtés": 0.25,
+        "humains": 0.25,
+        "toute": 0.25,
+        "sécurité": 0.25
+      }
+    },
+    "24": {
+      "chemin": "C:\\Users\\ayafa\\Downloads\\TP5_NOM1_NOM2\\TP5_MINI_PROJET\\collections\\html\\web_development.html",
+      "nom": "web_development.html",
+      "type": "HTML",
+      "nb_tokens": 45,
+      "tf": {
+        "développement": 0.6,
+        "web": 1.0,
+        "moderne": 0.6,
+        "utilise": 0.2,
+        "html": 0.2,
+        "css": 0.2,
+        "javascript": 0.4,
+        "frameworks": 0.2,
+        "react": 0.2,
+        "vue": 0.2,
+        "angular": 0.2,
+        "facilitent": 0.2,
+        "création": 0.2,
+        "interfaces": 0.2,
+        "utilisateur": 0.2,
+        "réactives": 0.2,
+        "performantes": 0.2,
+        "détails": 0.2,
+        "node": 0.2,
+        "permet": 0.2,
+        "exécution": 0.2,
+        "côté": 0.2,
+        "serveur": 0.2,
+        "rest": 0.2,
+        "graphql": 0.2,
+        "sont": 0.2,
+        "approches": 0.2,
+        "api": 0.2,
+        "sécurité": 0.2,
+        "inclut": 0.2,
+        "https": 0.2,
+        "cors": 0.2,
+        "protection": 0.2,
+        "contre": 0.2,
+        "xss": 0.2,
+        "csrf": 0.2
+      }
+    }
+  },
+  "tfidf": {
+    "algorithmique": {
+      "0": 1.1883164524871788
+    },
+    "étude": {
+      "0": 1.1883164524871788
+    },
+    "algorithmes": {
+      "0": 1.7657724170582543,
+      "8": 2.6486586255873816,
+      "20": 0.8828862085291271,
+      "22": 0.5297317251174763
+    },
+    "efficacité": {
+      "0": 1.1883164524871788
+    },
+    "complexité": {
+      "0": 2.3766329049743575
+    },
+    "temporelle": {
+      "0": 1.1883164524871788
+    },
+    "mesure": {
+      "0": 2.3766329049743575
+    },
+    "temps": {
+      "0": 1.1883164524871788
+    },
+    "exécution": {
+      "0": 0.9572673923005304,
+      "12": 1.4359010884507957,
+      "24": 0.5743604353803183
+    },
+    "fonction": {
+      "0": 1.1883164524871788
+    },
+    "taille": {
+      "0": 1.1883164524871788
+    },
+    "données": {
+      "0": 1.1821265921556545,
+      "1": 1.7731898882334818,
+      "4": 1.7731898882334818,
+      "5": 0.8865949441167409,
+      "6": 0.8865949441167409,
+      "7": 0.8865949441167409,
+      "8": 1.7731898882334818,
+      "9": 1.7731898882334818,
+      "11": 0.5910632960778273,
+      "12": 0.8865949441167409,
+      "16": 0.8865949441167409
+    },
+    "spatiale": {
+      "0": 1.1883164524871788
+    },
+    "mémoire": {
+      "0": 1.053161416451124,
+      "12": 1.579742124676686
+    },
+    "utilisée": {
+      "0": 0.8828862085291271,
+      "2": 0.8828862085291271,
+      "6": 1.3243293127936908,
+      "21": 0.6621646563968454
+    },
+    "tri": {
+      "0": 3.5649493574615367
+    },
+    "rapide": {
+      "0": 1.1883164524871788
+    },
+    "fusion": {
+      "0": 1.1883164524871788
+    },
+    "sont": {
+      "0": 0.9118165200835449,
+      "1": 0.2735449560250635,
+      "2": 1.3677247801253174,
+      "3": 0.45590826004177243,
+      "5": 1.3677247801253174,
+      "7": 0.34193119503132935,
+      "8": 0.45590826004177243,
+      "9": 0.9118165200835449,
+      "12": 0.6838623900626587,
+      "13": 0.45590826004177243,
+      "14": 0.34193119503132935,
+      "16": 0.6838623900626587,
+      "17": 0.45590826004177243,
+      "18": 0.45590826004177243,
+      "19": 0.45590826004177243,
+      "21": 0.34193119503132935,
+      "24": 0.2735449560250635
+    },
+    "fondamentaux": {
+      "0": 1.1883164524871788
+    },
+    "recherche": {
+      "0": 1.1883164524871788
+    },
+    "binaire": {
+      "0": 1.1883164524871788
+    },
+    "exemple": {
+      "0": 1.1883164524871788
+    },
+    "algorithme": {
+      "0": 1.1883164524871788
+    },
+    "efficace": {
+      "0": 1.1883164524871788
+    },
+    "graphes": {
+      "0": 1.1883164524871788
+    },
+    "arbres": {
+      "0": 1.1883164524871788
+    },
+    "structures": {
+      "0": 1.053161416451124,
+      "9": 1.053161416451124
+    },
+    "importantes": {
+      "0": 1.1883164524871788
+    },
+    "bases": {
+      "1": 2.138969614476922
+    },
+    "systèmes": {
+      "1": 0.46243727779323374,
+      "6": 1.1560931944830843,
+      "11": 0.7707287963220562,
+      "12": 1.1560931944830843,
+      "17": 0.7707287963220562,
+      "19": 0.7707287963220562
+    },
+    "organisés": {
+      "1": 0.7129898714923074
+    },
+    "stocker": {
+      "1": 0.7129898714923074
+    },
+    "récupérer": {
+      "1": 0.7129898714923074
+    },
+    "informations": {
+      "1": 0.7129898714923074
+    },
+    "relationnelles": {
+      "1": 0.7129898714923074
+    },
+    "utilisent": {
+      "1": 0.5743604353803183,
+      "4": 0.7179505442253978,
+      "8": 0.9572673923005304
+    },
+    "sql": {
+      "1": 0.6318968498706745,
+      "11": 1.053161416451124
+    },
+    "tables": {
+      "1": 0.7129898714923074
+    },
+    "liées": {
+      "1": 0.7129898714923074
+    },
+    "nosql": {
+      "1": 0.7129898714923074
+    },
+    "mongodb": {
+      "1": 0.7129898714923074
+    },
+    "redis": {
+      "1": 0.7129898714923074
+    },
+    "cassandra": {
+      "1": 0.7129898714923074
+    },
+    "offrent": {
+      "1": 0.6318968498706745,
+      "22": 0.6318968498706745
+    },
+    "flexibilité": {
+      "1": 0.6318968498706745,
+      "15": 1.053161416451124
+    },
+    "non": {
+      "1": 0.6318968498706745,
+      "8": 1.053161416451124
+    },
+    "structurées": {
+      "1": 0.7129898714923074
+    },
+    "indexation": {
+      "1": 0.7129898714923074
+    },
+    "améliore": {
+      "1": 0.6318968498706745,
+      "11": 1.053161416451124
+    },
+    "performances": {
+      "1": 0.7129898714923074
+    },
+    "requêtes": {
+      "1": 0.7129898714923074
+    },
+    "transactions": {
+      "1": 0.6318968498706745,
+      "2": 1.053161416451124
+    },
+    "acid": {
+      "1": 0.7129898714923074
+    },
+    "garantissent": {
+      "1": 0.6318968498706745,
+      "19": 1.053161416451124
+    },
+    "cohérence": {
+      "1": 0.7129898714923074
+    },
+    "blockchain": {
+      "2": 2.3766329049743575
+    },
+    "technologie": {
+      "2": 1.1883164524871788
+    },
+    "registre": {
+      "2": 1.1883164524871788
+    },
+    "distribué": {
+      "2": 1.053161416451124,
+      "16": 0.789871062338343
+    },
+    "immuable": {
+      "2": 1.1883164524871788
+    },
+    "regroupées": {
+      "2": 1.1883164524871788
+    },
+    "blocs": {
+      "2": 1.1883164524871788
+    },
+    "liés": {
+      "2": 1.1883164524871788
+    },
+    "cryptographiquement": {
+      "2": 1.1883164524871788
+    },
+    "bitcoin": {
+      "2": 1.1883164524871788
+    },
+    "ethereum": {
+      "2": 1.1883164524871788
+    },
+    "principales": {
+      "2": 0.9572673923005304,
+      "6": 1.4359010884507957,
+      "17": 0.9572673923005304
+    },
+    "cryptomonnaies": {
+      "2": 1.1883164524871788
+    },
+    "contrats": {
+      "2": 1.1883164524871788
+    },
+    "intelligents": {
+      "2": 1.1883164524871788
+    },
+    "automatisent": {
+      "2": 0.9572673923005304,
+      "18": 0.9572673923005304,
+      "23": 0.7179505442253978
+    },
+    "accords": {
+      "2": 1.1883164524871788
+    },
+    "intermédiaire": {
+      "2": 1.1883164524871788
+    },
+    "preuve": {
+      "2": 2.3766329049743575
+    },
+    "travail": {
+      "2": 0.9572673923005304,
+      "4": 0.7179505442253978,
+      "15": 0.9572673923005304
+    },
+    "enjeu": {
+      "2": 1.1883164524871788
+    },
+    "mécanismes": {
+      "2": 1.1883164524871788
+    },
+    "consensus": {
+      "2": 1.1883164524871788
+    },
+    "finance": {
+      "2": 0.9572673923005304,
+      "6": 1.4359010884507957,
+      "21": 0.7179505442253978
+    },
+    "supply": {
+      "2": 1.1883164524871788
+    },
+    "chain": {
+      "2": 1.1883164524871788
+    },
+    "santé": {
+      "2": 0.9572673923005304,
+      "20": 2.8718021769015913,
+      "21": 0.7179505442253978
+    },
+    "cloud": {
+      "3": 3.5649493574615367
+    },
+    "computing": {
+      "3": 1.053161416451124,
+      "7": 0.789871062338343
+    },
+    "offre": {
+      "3": 1.1883164524871788
+    },
+    "ressources": {
+      "3": 2.106322832902248,
+      "12": 1.579742124676686
+    },
+    "informatiques": {
+      "3": 0.8828862085291271,
+      "10": 0.6621646563968454,
+      "17": 0.8828862085291271,
+      "18": 0.8828862085291271
+    },
+    "demande": {
+      "3": 1.1883164524871788
+    },
+    "via": {
+      "3": 1.1883164524871788
+    },
+    "internet": {
+      "3": 0.9572673923005304,
+      "7": 1.4359010884507957,
+      "10": 0.7179505442253978
+    },
+    "aws": {
+      "3": 1.1883164524871788
+    },
+    "azure": {
+      "3": 1.1883164524871788
+    },
+    "google": {
+      "3": 1.053161416451124,
+      "22": 0.6318968498706745
+    },
+    "principaux": {
+      "3": 1.053161416451124,
+      "12": 1.579742124676686
+    },
+    "fournisseurs": {
+      "3": 1.1883164524871788
+    },
+    "modèles": {
+      "3": 0.7707287963220562,
+      "4": 1.1560931944830843,
+      "5": 1.1560931944830843,
+      "8": 0.7707287963220562,
+      "13": 0.7707287963220562,
+      "20": 0.7707287963220562
+    },
+    "incluent": {
+      "3": 0.9572673923005304,
+      "6": 1.4359010884507957,
+      "11": 0.9572673923005304
+    },
+    "iaas": {
+      "3": 1.1883164524871788
+    },
+    "paas": {
+      "3": 1.1883164524871788
+    },
+    "saas": {
+      "3": 1.1883164524871788
+    },
+    "virtualisation": {
+      "3": 1.1883164524871788
+    },
+    "permet": {
+      "3": 0.6518371483424787,
+      "8": 0.6518371483424787,
+      "12": 0.9777557225137181,
+      "13": 0.6518371483424787,
+      "14": 0.48887786125685906,
+      "18": 0.6518371483424787,
+      "19": 0.6518371483424787,
+      "23": 0.48887786125685906,
+      "24": 0.39110228900548727
+    },
+    "isolation": {
+      "3": 1.1883164524871788
+    },
+    "conteneurs": {
+      "3": 2.3766329049743575
+    },
+    "docker": {
+      "3": 1.053161416451124,
+      "18": 1.053161416451124
+    },
+    "facilitent": {
+      "3": 0.9572673923005304,
+      "18": 0.9572673923005304,
+      "24": 0.5743604353803183
+    },
+    "déploiement": {
+      "3": 1.053161416451124,
+      "18": 2.106322832902248
+    },
+    "applications": {
+      "3": 0.9572673923005304,
+      "13": 0.9572673923005304,
+      "18": 0.9572673923005304
+    },
+    "kubernetes": {
+      "3": 1.053161416451124,
+      "18": 1.053161416451124
+    },
+    "orchestre": {
+      "3": 1.1883164524871788
+    },
+    "grande": {
+      "3": 1.053161416451124,
+      "16": 0.789871062338343
+    },
+    "échelle": {
+      "3": 1.053161416451124,
+      "16": 0.789871062338343
+    },
+    "réduit": {
+      "3": 1.1883164524871788
+    },
+    "coûts": {
+      "3": 1.1883164524871788
+    },
+    "infrastructure": {
+      "3": 1.053161416451124,
+      "18": 2.106322832902248
+    },
+    "science": {
+      "4": 0.789871062338343,
+      "9": 1.053161416451124
+    },
+    "combine": {
+      "4": 0.789871062338343,
+      "23": 0.789871062338343
+    },
+    "statistiques": {
+      "4": 0.8912373393653842
+    },
+    "programmation": {
+      "4": 0.7179505442253978,
+      "9": 0.9572673923005304,
+      "23": 0.7179505442253978
+    },
+    "expertise": {
+      "4": 0.8912373393653842
+    },
+    "métier": {
+      "4": 0.8912373393653842
+    },
+    "exploration": {
+      "4": 0.8912373393653842
+    },
+    "eda": {
+      "4": 0.8912373393653842
+    },
+    "révèle": {
+      "4": 0.8912373393653842
+    },
+    "patterns": {
+      "4": 0.7179505442253978,
+      "8": 0.9572673923005304,
+      "19": 0.9572673923005304
+    },
+    "anomalies": {
+      "4": 0.8912373393653842
+    },
+    "visualisation": {
+      "4": 0.8912373393653842
+    },
+    "matplotlib": {
+      "4": 0.8912373393653842
+    },
+    "seaborn": {
+      "4": 0.8912373393653842
+    },
+    "aide": {
+      "4": 0.8912373393653842
+    },
+    "comprendre": {
+      "4": 0.789871062338343,
+      "13": 1.053161416451124
+    },
+    "préparation": {
+      "4": 0.8912373393653842
+    },
+    "représente": {
+      "4": 0.8912373393653842
+    },
+    "prédictifs": {
+      "4": 0.789871062338343,
+      "20": 1.053161416451124
+    },
+    "caractéristiques": {
+      "4": 0.8912373393653842
+    },
+    "prédictions": {
+      "4": 0.8912373393653842
+    },
+    "évaluation": {
+      "4": 0.8912373393653842
+    },
+    "utilise": {
+      "4": 0.5446637490854116,
+      "5": 1.0893274981708232,
+      "7": 0.5446637490854116,
+      "9": 0.7262183321138821,
+      "11": 0.7262183321138821,
+      "15": 0.7262183321138821,
+      "24": 0.4357309992683293
+    },
+    "métriques": {
+      "4": 0.8912373393653842
+    },
+    "accuracy": {
+      "4": 0.8912373393653842
+    },
+    "score": {
+      "4": 0.8912373393653842
+    },
+    "deep": {
+      "5": 1.579742124676686,
+      "21": 0.789871062338343
+    },
+    "learning": {
+      "5": 1.4359010884507957,
+      "8": 0.9572673923005304,
+      "21": 1.4359010884507957
+    },
+    "apprentissage": {
+      "5": 1.4359010884507957,
+      "6": 1.4359010884507957,
+      "8": 0.9572673923005304
+    },
+    "profond": {
+      "5": 1.7824746787307684
+    },
+    "réseaux": {
+      "5": 1.1560931944830843,
+      "6": 1.1560931944830843,
+      "8": 0.7707287963220562,
+      "10": 0.5780465972415422,
+      "14": 0.5780465972415422,
+      "21": 0.5780465972415422
+    },
+    "neurones": {
+      "5": 1.3243293127936908,
+      "6": 1.3243293127936908,
+      "8": 0.8828862085291271,
+      "21": 0.6621646563968454
+    },
+    "plusieurs": {
+      "5": 1.7824746787307684
+    },
+    "couches": {
+      "5": 1.579742124676686,
+      "10": 0.789871062338343
+    },
+    "apprendre": {
+      "5": 1.3243293127936908,
+      "6": 1.3243293127936908,
+      "8": 0.8828862085291271,
+      "9": 0.8828862085291271
+    },
+    "représentations": {
+      "5": 1.7824746787307684
+    },
+    "hiérarchiques": {
+      "5": 1.7824746787307684
+    },
+    "cnn": {
+      "5": 1.579742124676686,
+      "14": 0.789871062338343
+    },
+    "utilisés": {
+      "5": 1.7824746787307684
+    },
+    "vision": {
+      "5": 1.4359010884507957,
+      "6": 1.4359010884507957,
+      "14": 0.7179505442253978
+    },
+    "ordinateur": {
+      "5": 1.3243293127936908,
+      "6": 1.3243293127936908,
+      "12": 1.3243293127936908,
+      "14": 0.6621646563968454
+    },
+    "rnn": {
+      "5": 1.7824746787307684
+    },
+    "lstm": {
+      "5": 1.7824746787307684
+    },
+    "traitent": {
+      "5": 1.7824746787307684
+    },
+    "séquences": {
+      "5": 1.7824746787307684
+    },
+    "texte": {
+      "5": 1.579742124676686,
+      "13": 3.159484249353372
+    },
+    "transformers": {
+      "5": 1.7824746787307684
+    },
+    "ont": {
+      "5": 1.579742124676686,
+      "13": 1.053161416451124
+    },
+    "révolutionné": {
+      "5": 1.7824746787307684
+    },
+    "traitement": {
+      "5": 1.2331685343967136,
+      "6": 1.2331685343967136,
+      "13": 0.8221123562644757,
+      "14": 0.6165842671983568,
+      "16": 0.6165842671983568
+    },
+    "langage": {
+      "5": 2.6486586255873816,
+      "6": 1.3243293127936908,
+      "9": 0.8828862085291271,
+      "13": 0.8828862085291271
+    },
+    "naturel": {
+      "5": 1.4359010884507957,
+      "6": 1.4359010884507957,
+      "13": 0.9572673923005304
+    },
+    "gpt": {
+      "5": 1.579742124676686,
+      "13": 1.053161416451124
+    },
+    "bert": {
+      "5": 1.579742124676686,
+      "13": 1.053161416451124
+    },
+    "autres": {
+      "5": 1.7824746787307684
+    },
+    "grands": {
+      "5": 1.579742124676686,
+      "16": 0.789871062338343
+    },
+    "basés": {
+      "5": 1.7824746787307684
+    },
+    "architecture": {
+      "5": 1.7824746787307684
+    },
+    "intelligence": {
+      "6": 2.6486586255873816,
+      "8": 0.8828862085291271,
+      "20": 0.8828862085291271,
+      "21": 2.6486586255873816
+    },
+    "artificielle": {
+      "6": 1.3243293127936908,
+      "8": 0.8828862085291271,
+      "20": 0.8828862085291271,
+      "21": 1.9864939691905361
+    },
+    "domaine": {
+      "6": 1.3243293127936908,
+      "10": 0.6621646563968454,
+      "13": 0.8828862085291271,
+      "21": 0.6621646563968454
+    },
+    "informatique": {
+      "6": 1.2331685343967136,
+      "11": 0.8221123562644757,
+      "21": 0.6165842671983568,
+      "22": 1.4798022412760563,
+      "23": 0.6165842671983568
+    },
+    "vise": {
+      "6": 1.579742124676686,
+      "21": 0.789871062338343
+    },
+    "créer": {
+      "6": 1.4359010884507957,
+      "21": 0.7179505442253978,
+      "23": 0.7179505442253978
+    },
+    "capables": {
+      "6": 1.579742124676686,
+      "21": 0.789871062338343
+    },
+    "simuler": {
+      "6": 1.579742124676686,
+      "21": 0.789871062338343
+    },
+    "humaine": {
+      "6": 1.579742124676686,
+      "21": 0.789871062338343
+    },
+    "branches": {
+      "6": 1.7824746787307684
+    },
+    "automatique": {
+      "6": 1.4359010884507957,
+      "8": 0.9572673923005304,
+      "13": 1.9145347846010607
+    },
+    "robotique": {
+      "6": 1.579742124676686,
+      "23": 3.159484249353372
+    },
+    "artificiels": {
+      "6": 1.579742124676686,
+      "21": 0.789871062338343
+    },
+    "inspirent": {
+      "6": 1.579742124676686,
+      "21": 0.789871062338343
+    },
+    "cerveau": {
+      "6": 1.579742124676686,
+      "21": 0.789871062338343
+    },
+    "humain": {
+      "6": 1.579742124676686,
+      "21": 0.789871062338343
+    },
+    "partir": {
+      "6": 1.579742124676686,
+      "8": 1.053161416451124
+    },
+    "nombreux": {
+      "6": 1.579742124676686,
+      "21": 0.789871062338343
+    },
+    "domaines": {
+      "6": 1.579742124676686,
+      "21": 1.579742124676686
+    },
+    "médecine": {
+      "6": 1.7824746787307684
+    },
+    "transports": {
+      "6": 1.579742124676686,
+      "21": 0.789871062338343
+    },
+    "éducation": {
+      "6": 1.579742124676686,
+      "21": 0.789871062338343
+    },
+    "objets": {
+      "7": 0.789871062338343,
+      "14": 1.579742124676686
+    },
+    "iot": {
+      "7": 2.6737120180961527
+    },
+    "connecte": {
+      "7": 0.8912373393653842
+    },
+    "appareils": {
+      "7": 3.5649493574615367
+    },
+    "physiques": {
+      "7": 0.8912373393653842
+    },
+    "capteurs": {
+      "7": 0.8912373393653842
+    },
+    "collectent": {
+      "7": 0.8912373393653842
+    },
+    "environnement": {
+      "7": 0.8912373393653842
+    },
+    "protocoles": {
+      "7": 0.8912373393653842
+    },
+    "mqtt": {
+      "7": 0.8912373393653842
+    },
+    "coap": {
+      "7": 0.8912373393653842
+    },
+    "adaptés": {
+      "7": 0.8912373393653842
+    },
+    "contraints": {
+      "7": 0.8912373393653842
+    },
+    "maison": {
+      "7": 0.8912373393653842
+    },
+    "intelligente": {
+      "7": 0.8912373393653842
+    },
+    "automatisation": {
+      "7": 0.789871062338343,
+      "23": 1.579742124676686
+    },
+    "edge": {
+      "7": 0.8912373393653842
+    },
+    "traite": {
+      "7": 0.8912373393653842
+    },
+    "près": {
+      "7": 0.8912373393653842
+    },
+    "source": {
+      "7": 0.8912373393653842
+    },
+    "sécurité": {
+      "7": 0.5780465972415422,
+      "10": 0.5780465972415422,
+      "11": 2.3121863889661687,
+      "17": 1.5414575926441123,
+      "23": 0.5780465972415422,
+      "24": 0.46243727779323374
+    },
+    "défi": {
+      "7": 0.8912373393653842
+    },
+    "majeur": {
+      "7": 0.8912373393653842
+    },
+    "milliards": {
+      "7": 0.8912373393653842
+    },
+    "connectés": {
+      "7": 0.8912373393653842
+    },
+    "machine": {
+      "8": 1.053161416451124,
+      "21": 0.789871062338343
+    },
+    "branche": {
+      "8": 1.1883164524871788
+    },
+    "machines": {
+      "8": 0.7707287963220562,
+      "10": 0.5780465972415422,
+      "13": 0.7707287963220562,
+      "14": 0.5780465972415422,
+      "21": 0.5780465972415422,
+      "23": 0.5780465972415422
+    },
+    "explicitement": {
+      "8": 1.1883164524871788
+    },
+    "programmées": {
+      "8": 1.1883164524871788
+    },
+    "supervisés": {
+      "8": 2.3766329049743575
+    },
+    "étiquetées": {
+      "8": 1.1883164524871788
+    },
+    "entraîner": {
+      "8": 1.1883164524871788
+    },
+    "découvrent": {
+      "8": 1.1883164524871788
+    },
+    "cachés": {
+      "8": 1.1883164524871788
+    },
+    "forêts": {
+      "8": 1.1883164524871788
+    },
+    "aléatoires": {
+      "8": 1.1883164524871788
+    },
+    "svm": {
+      "8": 1.1883164524871788
+    },
+    "exemples": {
+      "8": 1.1883164524871788
+    },
+    "populaires": {
+      "8": 1.053161416451124,
+      "18": 1.053161416451124
+    },
+    "python": {
+      "9": 2.3766329049743575
+    },
+    "polyvalent": {
+      "9": 1.1883164524871788
+    },
+    "facile": {
+      "9": 1.1883164524871788
+    },
+    "largement": {
+      "9": 1.1883164524871788
+    },
+    "utilisé": {
+      "9": 1.1883164524871788
+    },
+    "développement": {
+      "9": 1.6442247125289513,
+      "15": 1.6442247125289513,
+      "18": 0.8221123562644757,
+      "19": 0.8221123562644757,
+      "24": 1.4798022412760563
+    },
+    "web": {
+      "9": 2.106322832902248,
+      "24": 3.159484249353372
+    },
+    "bibliothèques": {
+      "9": 1.1883164524871788
+    },
+    "numpy": {
+      "9": 1.1883164524871788
+    },
+    "pandas": {
+      "9": 1.1883164524871788
+    },
+    "scikit": {
+      "9": 1.1883164524871788
+    },
+    "learn": {
+      "9": 1.1883164524871788
+    },
+    "essentielles": {
+      "9": 1.1883164524871788
+    },
+    "analyse": {
+      "9": 0.9572673923005304,
+      "13": 0.9572673923005304,
+      "16": 0.7179505442253978
+    },
+    "flask": {
+      "9": 1.1883164524871788
+    },
+    "django": {
+      "9": 1.1883164524871788
+    },
+    "permettent": {
+      "9": 0.8828862085291271,
+      "10": 0.6621646563968454,
+      "12": 1.3243293127936908,
+      "16": 0.6621646563968454
+    },
+    "indentation": {
+      "9": 1.1883164524871788
+    },
+    "structurer": {
+      "9": 1.1883164524871788
+    },
+    "code": {
+      "9": 0.9572673923005304,
+      "18": 1.9145347846010607,
+      "19": 0.9572673923005304
+    },
+    "listes": {
+      "9": 1.1883164524871788
+    },
+    "dictionnaires": {
+      "9": 1.1883164524871788
+    },
+    "tuples": {
+      "9": 1.1883164524871788
+    },
+    "base": {
+      "9": 0.9572673923005304,
+      "10": 0.7179505442253978,
+      "14": 0.7179505442253978
+    },
+    "communication": {
+      "10": 0.789871062338343,
+      "12": 1.579742124676686
+    },
+    "ordinateurs": {
+      "10": 0.789871062338343,
+      "22": 0.6318968498706745
+    },
+    "modèle": {
+      "10": 0.789871062338343,
+      "17": 1.053161416451124
+    },
+    "osi": {
+      "10": 0.8912373393653842
+    },
+    "définit": {
+      "10": 0.789871062338343,
+      "15": 1.053161416451124
+    },
+    "réseau": {
+      "10": 3.5649493574615367
+    },
+    "protocole": {
+      "10": 0.8912373393653842
+    },
+    "tcp": {
+      "10": 0.8912373393653842
+    },
+    "adresses": {
+      "10": 1.7824746787307684
+    },
+    "identifient": {
+      "10": 0.789871062338343,
+      "11": 1.053161416451124
+    },
+    "dns": {
+      "10": 0.8912373393653842
+    },
+    "traduit": {
+      "10": 0.8912373393653842
+    },
+    "noms": {
+      "10": 0.8912373393653842
+    },
+    "routeurs": {
+      "10": 0.8912373393653842
+    },
+    "dirigent": {
+      "10": 0.8912373393653842
+    },
+    "trafic": {
+      "10": 0.8912373393653842
+    },
+    "comprend": {
+      "10": 0.8912373393653842
+    },
+    "pare": {
+      "10": 0.8912373393653842
+    },
+    "feux": {
+      "10": 0.8912373393653842
+    },
+    "vpn": {
+      "10": 0.8912373393653842
+    },
+    "chiffrement": {
+      "10": 0.789871062338343,
+      "11": 1.053161416451124
+    },
+    "protège": {
+      "11": 2.106322832902248,
+      "17": 1.053161416451124
+    },
+    "contre": {
+      "11": 0.9572673923005304,
+      "17": 0.9572673923005304,
+      "24": 0.5743604353803183
+    },
+    "menaces": {
+      "11": 1.053161416451124,
+      "17": 1.053161416451124
+    },
+    "confidentielles": {
+      "11": 1.1883164524871788
+    },
+    "attaques": {
+      "11": 1.053161416451124,
+      "17": 2.106322832902248
+    },
+    "courantes": {
+      "11": 1.1883164524871788
+    },
+    "phishing": {
+      "11": 1.053161416451124,
+      "17": 1.053161416451124
+    },
+    "ransomwares": {
+      "11": 1.053161416451124,
+      "17": 1.053161416451124
+    },
+    "injections": {
+      "11": 1.1883164524871788
+    },
+    "authentification": {
+      "11": 1.1883164524871788
+    },
+    "deux": {
+      "11": 1.1883164524871788
+    },
+    "facteurs": {
+      "11": 1.1883164524871788
+    },
+    "comptes": {
+      "11": 1.1883164524871788
+    },
+    "audits": {
+      "11": 1.1883164524871788
+    },
+    "vulnérabilités": {
+      "11": 1.1883164524871788
+    },
+    "cryptographie": {
+      "11": 1.053161416451124,
+      "22": 0.6318968498706745
+    },
+    "asymétrique": {
+      "11": 1.1883164524871788
+    },
+    "paires": {
+      "11": 1.1883164524871788
+    },
+    "clés": {
+      "11": 1.053161416451124,
+      "13": 1.053161416451124
+    },
+    "publique": {
+      "11": 1.1883164524871788
+    },
+    "privée": {
+      "11": 1.1883164524871788
+    },
+    "système": {
+      "12": 3.5649493574615367
+    },
+    "exploitation": {
+      "12": 1.7824746787307684
+    },
+    "gère": {
+      "12": 1.7824746787307684
+    },
+    "matérielles": {
+      "12": 1.7824746787307684
+    },
+    "logicielles": {
+      "12": 1.7824746787307684
+    },
+    "linux": {
+      "12": 1.7824746787307684
+    },
+    "windows": {
+      "12": 1.7824746787307684
+    },
+    "macos": {
+      "12": 1.7824746787307684
+    },
+    "gestion": {
+      "12": 3.5649493574615367
+    },
+    "processus": {
+      "12": 1.7824746787307684
+    },
+    "simultanée": {
+      "12": 1.7824746787307684
+    },
+    "programmes": {
+      "12": 1.7824746787307684
+    },
+    "alloue": {
+      "12": 1.7824746787307684
+    },
+    "libère": {
+      "12": 1.7824746787307684
+    },
+    "ram": {
+      "12": 1.7824746787307684
+    },
+    "fichiers": {
+      "12": 1.7824746787307684
+    },
+    "organise": {
+      "12": 1.7824746787307684
+    },
+    "disque": {
+      "12": 1.7824746787307684
+    },
+    "pilotes": {
+      "12": 1.7824746787307684
+    },
+    "matériel": {
+      "12": 1.7824746787307684
+    },
+    "nlp": {
+      "13": 1.1883164524871788
+    },
+    "générer": {
+      "13": 1.1883164524871788
+    },
+    "tokenisation": {
+      "13": 1.1883164524871788
+    },
+    "divise": {
+      "13": 1.1883164524871788
+    },
+    "unités": {
+      "13": 1.1883164524871788
+    },
+    "lemmatisation": {
+      "13": 1.1883164524871788
+    },
+    "stemming": {
+      "13": 1.1883164524871788
+    },
+    "normalisent": {
+      "13": 1.1883164524871788
+    },
+    "mots": {
+      "13": 2.3766329049743575
+    },
+    "langue": {
+      "13": 1.1883164524871788
+    },
+    "transformé": {
+      "13": 1.1883164524871788
+    },
+    "traduction": {
+      "13": 1.1883164524871788
+    },
+    "sentiment": {
+      "13": 1.1883164524871788
+    },
+    "génération": {
+      "13": 1.1883164524871788
+    },
+    "embeddings": {
+      "13": 1.1883164524871788
+    },
+    "représentent": {
+      "13": 1.1883164524871788
+    },
+    "vecteurs": {
+      "13": 1.1883164524871788
+    },
+    "interpréter": {
+      "14": 0.8912373393653842
+    },
+    "images": {
+      "14": 3.159484249353372,
+      "20": 1.053161416451124
+    },
+    "convolutifs": {
+      "14": 0.8912373393653842
+    },
+    "reconnaissance": {
+      "14": 0.8912373393653842
+    },
+    "détection": {
+      "14": 0.8912373393653842
+    },
+    "localise": {
+      "14": 0.8912373393653842
+    },
+    "classifie": {
+      "14": 0.8912373393653842
+    },
+    "image": {
+      "14": 0.8912373393653842
+    },
+    "segmentation": {
+      "14": 0.8912373393653842
+    },
+    "sémantique": {
+      "14": 0.8912373393653842
+    },
+    "attribue": {
+      "14": 0.8912373393653842
+    },
+    "classe": {
+      "14": 0.8912373393653842
+    },
+    "chaque": {
+      "14": 0.8912373393653842
+    },
+    "pixel": {
+      "14": 0.8912373393653842
+    },
+    "opencv": {
+      "14": 0.8912373393653842
+    },
+    "bibliothèque": {
+      "14": 0.8912373393653842
+    },
+    "populaire": {
+      "14": 0.8912373393653842
+    },
+    "gans": {
+      "14": 0.8912373393653842
+    },
+    "génèrent": {
+      "14": 0.8912373393653842
+    },
+    "réalistes": {
+      "14": 0.8912373393653842
+    },
+    "méthodes": {
+      "15": 3.5649493574615367
+    },
+    "agiles": {
+      "15": 3.5649493574615367
+    },
+    "favorisent": {
+      "15": 1.1883164524871788
+    },
+    "collaboration": {
+      "15": 1.1883164524871788
+    },
+    "logiciel": {
+      "15": 1.053161416451124,
+      "19": 3.159484249353372
+    },
+    "scrum": {
+      "15": 1.1883164524871788
+    },
+    "sprints": {
+      "15": 1.1883164524871788
+    },
+    "semaines": {
+      "15": 1.1883164524871788
+    },
+    "cérémonies": {
+      "15": 1.1883164524871788
+    },
+    "régulières": {
+      "15": 1.1883164524871788
+    },
+    "détails": {
+      "15": 0.6200670884077037,
+      "16": 0.46505031630577787,
+      "17": 0.6200670884077037,
+      "18": 0.6200670884077037,
+      "19": 0.6200670884077037,
+      "20": 0.6200670884077037,
+      "21": 0.46505031630577787,
+      "22": 0.3720402530446223,
+      "23": 0.46505031630577787,
+      "24": 0.3720402530446223
+    },
+    "kanban": {
+      "15": 1.1883164524871788
+    },
+    "visualise": {
+      "15": 1.1883164524871788
+    },
+    "flux": {
+      "15": 1.1883164524871788
+    },
+    "tableau": {
+      "15": 1.1883164524871788
+    },
+    "extreme": {
+      "15": 1.1883164524871788
+    },
+    "programming": {
+      "15": 1.1883164524871788
+    },
+    "met": {
+      "15": 1.1883164524871788
+    },
+    "accent": {
+      "15": 1.1883164524871788
+    },
+    "bonnes": {
+      "15": 1.1883164524871788
+    },
+    "pratiques": {
+      "15": 1.1883164524871788
+    },
+    "manifeste": {
+      "15": 1.1883164524871788
+    },
+    "agile": {
+      "15": 1.1883164524871788
+    },
+    "valeurs": {
+      "15": 1.1883164524871788
+    },
+    "principes": {
+      "15": 1.053161416451124,
+      "19": 2.106322832902248
+    },
+    "big": {
+      "16": 3.5649493574615367
+    },
+    "data": {
+      "16": 3.5649493574615367
+    },
+    "analytics": {
+      "16": 1.7824746787307684
+    },
+    "désigne": {
+      "16": 0.8912373393653842
+    },
+    "ensembles": {
+      "16": 0.8912373393653842
+    },
+    "trop": {
+      "16": 0.8912373393653842
+    },
+    "traités": {
+      "16": 0.8912373393653842
+    },
+    "outils": {
+      "16": 0.789871062338343,
+      "18": 1.053161416451124
+    },
+    "traditionnels": {
+      "16": 0.8912373393653842
+    },
+    "hadoop": {
+      "16": 0.8912373393653842
+    },
+    "spark": {
+      "16": 0.8912373393653842
+    },
+    "frameworks": {
+      "16": 0.789871062338343,
+      "24": 0.6318968498706745
+    },
+    "volume": {
+      "16": 0.8912373393653842
+    },
+    "vitesse": {
+      "16": 0.8912373393653842
+    },
+    "variété": {
+      "16": 0.8912373393653842
+    },
+    "véracité": {
+      "16": 0.8912373393653842
+    },
+    "valeur": {
+      "16": 0.8912373393653842
+    },
+    "entrepôts": {
+      "16": 0.8912373393653842
+    },
+    "snowflake": {
+      "16": 0.8912373393653842
+    },
+    "bigquery": {
+      "16": 0.8912373393653842
+    },
+    "cybersécurité": {
+      "17": 3.5649493574615367
+    },
+    "malveillantes": {
+      "17": 1.1883164524871788
+    },
+    "malwares": {
+      "17": 1.1883164524871788
+    },
+    "ddos": {
+      "17": 1.1883164524871788
+    },
+    "certifications": {
+      "17": 1.1883164524871788
+    },
+    "cissp": {
+      "17": 1.1883164524871788
+    },
+    "ceh": {
+      "17": 1.1883164524871788
+    },
+    "valident": {
+      "17": 1.1883164524871788
+    },
+    "compétences": {
+      "17": 1.1883164524871788
+    },
+    "zero": {
+      "17": 1.1883164524871788
+    },
+    "trust": {
+      "17": 1.1883164524871788
+    },
+    "confiance": {
+      "17": 1.1883164524871788
+    },
+    "aucun": {
+      "17": 1.1883164524871788
+    },
+    "acteur": {
+      "17": 1.1883164524871788
+    },
+    "défaut": {
+      "17": 1.1883164524871788
+    },
+    "devops": {
+      "18": 3.5649493574615367
+    },
+    "culture": {
+      "18": 1.1883164524871788
+    },
+    "rapproche": {
+      "18": 1.1883164524871788
+    },
+    "opérations": {
+      "18": 1.1883164524871788
+    },
+    "intégration": {
+      "18": 1.053161416451124,
+      "19": 1.053161416451124
+    },
+    "continue": {
+      "18": 1.1883164524871788
+    },
+    "continu": {
+      "18": 1.1883164524871788
+    },
+    "tests": {
+      "18": 1.053161416451124,
+      "19": 1.053161416451124
+    },
+    "déploiements": {
+      "18": 1.1883164524871788
+    },
+    "jenkins": {
+      "18": 1.1883164524871788
+    },
+    "gitlab": {
+      "18": 1.1883164524871788
+    },
+    "github": {
+      "18": 1.1883164524871788
+    },
+    "actions": {
+      "18": 1.1883164524871788
+    },
+    "conteneurisées": {
+      "18": 1.1883164524871788
+    },
+    "gérer": {
+      "18": 1.1883164524871788
+    },
+    "génie": {
+      "19": 3.5649493574615367
+    },
+    "applique": {
+      "19": 1.1883164524871788
+    },
+    "ingénierie": {
+      "19": 1.1883164524871788
+    },
+    "logiciels": {
+      "19": 2.3766329049743575
+    },
+    "design": {
+      "19": 1.1883164524871788
+    },
+    "solutions": {
+      "19": 1.1883164524871788
+    },
+    "réutilisables": {
+      "19": 1.1883164524871788
+    },
+    "problèmes": {
+      "19": 1.053161416451124,
+      "22": 0.6318968498706745
+    },
+    "courants": {
+      "19": 1.1883164524871788
+    },
+    "solid": {
+      "19": 1.1883164524871788
+    },
+    "ensemble": {
+      "19": 1.1883164524871788
+    },
+    "orienté": {
+      "19": 1.1883164524871788
+    },
+    "objet": {
+      "19": 1.1883164524871788
+    },
+    "maintenable": {
+      "19": 1.1883164524871788
+    },
+    "unitaires": {
+      "19": 1.1883164524871788
+    },
+    "bout": {
+      "19": 2.3766329049743575
+    },
+    "qualité": {
+      "19": 1.1883164524871788
+    },
+    "uml": {
+      "19": 1.1883164524871788
+    },
+    "modéliser": {
+      "19": 1.1883164524871788
+    },
+    "transforme": {
+      "20": 1.1883164524871788
+    },
+    "secteur": {
+      "20": 1.1883164524871788
+    },
+    "diagnostic": {
+      "20": 1.1883164524871788
+    },
+    "analysent": {
+      "20": 1.1883164524871788
+    },
+    "médicales": {
+      "20": 1.1883164524871788
+    },
+    "précision": {
+      "20": 1.1883164524871788
+    },
+    "comparable": {
+      "20": 1.1883164524871788
+    },
+    "médecins": {
+      "20": 1.1883164524871788
+    },
+    "anticipent": {
+      "20": 1.1883164524871788
+    },
+    "risques": {
+      "20": 1.1883164524871788
+    },
+    "maladies": {
+      "20": 1.1883164524871788
+    },
+    "robots": {
+      "20": 1.053161416451124,
+      "23": 2.369613187015029
+    },
+    "chirurgicaux": {
+      "20": 1.1883164524871788
+    },
+    "assistent": {
+      "20": 1.1883164524871788
+    },
+    "chirurgiens": {
+      "20": 1.1883164524871788
+    },
+    "découverte": {
+      "20": 1.1883164524871788
+    },
+    "médicaments": {
+      "20": 1.1883164524871788
+    },
+    "accélérée": {
+      "20": 1.1883164524871788
+    },
+    "introduction": {
+      "21": 1.7824746787307684
+    },
+    "loisirs": {
+      "21": 0.8912373393653842
+    },
+    "quantique": {
+      "22": 3.5649493574615367
+    },
+    "exploite": {
+      "22": 0.7129898714923074
+    },
+    "phénomènes": {
+      "22": 0.7129898714923074
+    },
+    "quantiques": {
+      "22": 1.4259797429846148
+    },
+    "superposition": {
+      "22": 0.7129898714923074
+    },
+    "intrication": {
+      "22": 0.7129898714923074
+    },
+    "qubits": {
+      "22": 0.7129898714923074
+    },
+    "peuvent": {
+      "22": 0.7129898714923074
+    },
+    "représenter": {
+      "22": 0.7129898714923074
+    },
+    "simultanément": {
+      "22": 0.7129898714923074
+    },
+    "shor": {
+      "22": 0.7129898714923074
+    },
+    "grover": {
+      "22": 0.7129898714923074
+    },
+    "avantages": {
+      "22": 0.7129898714923074
+    },
+    "exponentiels": {
+      "22": 0.7129898714923074
+    },
+    "certains": {
+      "22": 0.7129898714923074
+    },
+    "ibm": {
+      "22": 0.7129898714923074
+    },
+    "wave": {
+      "22": 0.7129898714923074
+    },
+    "développent": {
+      "22": 0.7129898714923074
+    },
+    "post": {
+      "22": 0.7129898714923074
+    },
+    "prépare": {
+      "22": 0.7129898714923074
+    },
+    "ère": {
+      "22": 0.7129898714923074
+    },
+    "mécanique": {
+      "23": 0.8912373393653842
+    },
+    "électronique": {
+      "23": 0.8912373393653842
+    },
+    "autonomes": {
+      "23": 0.8912373393653842
+    },
+    "industriels": {
+      "23": 0.8912373393653842
+    },
+    "chaînes": {
+      "23": 0.8912373393653842
+    },
+    "production": {
+      "23": 0.8912373393653842
+    },
+    "ros": {
+      "23": 0.8912373393653842
+    },
+    "robot": {
+      "23": 0.8912373393653842
+    },
+    "operating": {
+      "23": 0.8912373393653842
+    },
+    "system": {
+      "23": 0.8912373393653842
+    },
+    "framework": {
+      "23": 0.8912373393653842
+    },
+    "standard": {
+      "23": 0.8912373393653842
+    },
+    "collaborative": {
+      "23": 0.8912373393653842
+    },
+    "travailler": {
+      "23": 0.8912373393653842
+    },
+    "côtés": {
+      "23": 0.8912373393653842
+    },
+    "humains": {
+      "23": 0.8912373393653842
+    },
+    "toute": {
+      "23": 0.8912373393653842
+    },
+    "moderne": {
+      "24": 2.138969614476922
+    },
+    "html": {
+      "24": 0.7129898714923074
+    },
+    "css": {
+      "24": 0.7129898714923074
+    },
+    "javascript": {
+      "24": 1.4259797429846148
+    },
+    "react": {
+      "24": 0.7129898714923074
+    },
+    "vue": {
+      "24": 0.7129898714923074
+    },
+    "angular": {
+      "24": 0.7129898714923074
+    },
+    "création": {
+      "24": 0.7129898714923074
+    },
+    "interfaces": {
+      "24": 0.7129898714923074
+    },
+    "utilisateur": {
+      "24": 0.7129898714923074
+    },
+    "réactives": {
+      "24": 0.7129898714923074
+    },
+    "performantes": {
+      "24": 0.7129898714923074
+    },
+    "node": {
+      "24": 0.7129898714923074
+    },
+    "côté": {
+      "24": 0.7129898714923074
+    },
+    "serveur": {
+      "24": 0.7129898714923074
+    },
+    "rest": {
+      "24": 0.7129898714923074
+    },
+    "graphql": {
+      "24": 0.7129898714923074
+    },
+    "approches": {
+      "24": 0.7129898714923074
+    },
+    "api": {
+      "24": 0.7129898714923074
+    },
+    "inclut": {
+      "24": 0.7129898714923074
+    },
+    "https": {
+      "24": 0.7129898714923074
+    },
+    "cors": {
+      "24": 0.7129898714923074
+    },
+    "protection": {
+      "24": 0.7129898714923074
+    },
+    "xss": {
+      "24": 0.7129898714923074
+    },
+    "csrf": {
+      "24": 0.7129898714923074
+    }
+  },
+  "index_inverse": {
+    "algorithmique": {
+      "0": 0.3333333333333333
+    },
+    "étude": {
+      "0": 0.3333333333333333
+    },
+    "algorithmes": {
+      "0": 0.6666666666666666,
+      "8": 1.0,
+      "20": 0.3333333333333333,
+      "22": 0.2
+    },
+    "efficacité": {
+      "0": 0.3333333333333333
+    },
+    "complexité": {
+      "0": 0.6666666666666666
+    },
+    "temporelle": {
+      "0": 0.3333333333333333
+    },
+    "mesure": {
+      "0": 0.6666666666666666
+    },
+    "temps": {
+      "0": 0.3333333333333333
+    },
+    "exécution": {
+      "0": 0.3333333333333333,
+      "12": 0.5,
+      "24": 0.2
+    },
+    "fonction": {
+      "0": 0.3333333333333333
+    },
+    "taille": {
+      "0": 0.3333333333333333
+    },
+    "données": {
+      "0": 0.6666666666666666,
+      "1": 1.0,
+      "4": 1.0,
+      "5": 0.5,
+      "6": 0.5,
+      "7": 0.5,
+      "8": 1.0,
+      "9": 1.0,
+      "11": 0.3333333333333333,
+      "12": 0.5,
+      "16": 0.5
+    },
+    "spatiale": {
+      "0": 0.3333333333333333
+    },
+    "mémoire": {
+      "0": 0.3333333333333333,
+      "12": 0.5
+    },
+    "utilisée": {
+      "0": 0.3333333333333333,
+      "2": 0.3333333333333333,
+      "6": 0.5,
+      "21": 0.25
+    },
+    "tri": {
+      "0": 1.0
+    },
+    "rapide": {
+      "0": 0.3333333333333333
+    },
+    "fusion": {
+      "0": 0.3333333333333333
+    },
+    "sont": {
+      "0": 0.6666666666666666,
+      "1": 0.2,
+      "2": 1.0,
+      "3": 0.3333333333333333,
+      "5": 1.0,
+      "7": 0.25,
+      "8": 0.3333333333333333,
+      "9": 0.6666666666666666,
+      "12": 0.5,
+      "13": 0.3333333333333333,
+      "14": 0.25,
+      "16": 0.5,
+      "17": 0.3333333333333333,
+      "18": 0.3333333333333333,
+      "19": 0.3333333333333333,
+      "21": 0.25,
+      "24": 0.2
+    },
+    "fondamentaux": {
+      "0": 0.3333333333333333
+    },
+    "recherche": {
+      "0": 0.3333333333333333
+    },
+    "binaire": {
+      "0": 0.3333333333333333
+    },
+    "exemple": {
+      "0": 0.3333333333333333
+    },
+    "algorithme": {
+      "0": 0.3333333333333333
+    },
+    "efficace": {
+      "0": 0.3333333333333333
+    },
+    "graphes": {
+      "0": 0.3333333333333333
+    },
+    "arbres": {
+      "0": 0.3333333333333333
+    },
+    "structures": {
+      "0": 0.3333333333333333,
+      "9": 0.3333333333333333
+    },
+    "importantes": {
+      "0": 0.3333333333333333
+    },
+    "bases": {
+      "1": 0.6
+    },
+    "systèmes": {
+      "1": 0.2,
+      "6": 0.5,
+      "11": 0.3333333333333333,
+      "12": 0.5,
+      "17": 0.3333333333333333,
+      "19": 0.3333333333333333
+    },
+    "organisés": {
+      "1": 0.2
+    },
+    "stocker": {
+      "1": 0.2
+    },
+    "récupérer": {
+      "1": 0.2
+    },
+    "informations": {
+      "1": 0.2
+    },
+    "relationnelles": {
+      "1": 0.2
+    },
+    "utilisent": {
+      "1": 0.2,
+      "4": 0.25,
+      "8": 0.3333333333333333
+    },
+    "sql": {
+      "1": 0.2,
+      "11": 0.3333333333333333
+    },
+    "tables": {
+      "1": 0.2
+    },
+    "liées": {
+      "1": 0.2
+    },
+    "nosql": {
+      "1": 0.2
+    },
+    "mongodb": {
+      "1": 0.2
+    },
+    "redis": {
+      "1": 0.2
+    },
+    "cassandra": {
+      "1": 0.2
+    },
+    "offrent": {
+      "1": 0.2,
+      "22": 0.2
+    },
+    "flexibilité": {
+      "1": 0.2,
+      "15": 0.3333333333333333
+    },
+    "non": {
+      "1": 0.2,
+      "8": 0.3333333333333333
+    },
+    "structurées": {
+      "1": 0.2
+    },
+    "indexation": {
+      "1": 0.2
+    },
+    "améliore": {
+      "1": 0.2,
+      "11": 0.3333333333333333
+    },
+    "performances": {
+      "1": 0.2
+    },
+    "requêtes": {
+      "1": 0.2
+    },
+    "transactions": {
+      "1": 0.2,
+      "2": 0.3333333333333333
+    },
+    "acid": {
+      "1": 0.2
+    },
+    "garantissent": {
+      "1": 0.2,
+      "19": 0.3333333333333333
+    },
+    "cohérence": {
+      "1": 0.2
+    },
+    "blockchain": {
+      "2": 0.6666666666666666
+    },
+    "technologie": {
+      "2": 0.3333333333333333
+    },
+    "registre": {
+      "2": 0.3333333333333333
+    },
+    "distribué": {
+      "2": 0.3333333333333333,
+      "16": 0.25
+    },
+    "immuable": {
+      "2": 0.3333333333333333
+    },
+    "regroupées": {
+      "2": 0.3333333333333333
+    },
+    "blocs": {
+      "2": 0.3333333333333333
+    },
+    "liés": {
+      "2": 0.3333333333333333
+    },
+    "cryptographiquement": {
+      "2": 0.3333333333333333
+    },
+    "bitcoin": {
+      "2": 0.3333333333333333
+    },
+    "ethereum": {
+      "2": 0.3333333333333333
+    },
+    "principales": {
+      "2": 0.3333333333333333,
+      "6": 0.5,
+      "17": 0.3333333333333333
+    },
+    "cryptomonnaies": {
+      "2": 0.3333333333333333
+    },
+    "contrats": {
+      "2": 0.3333333333333333
+    },
+    "intelligents": {
+      "2": 0.3333333333333333
+    },
+    "automatisent": {
+      "2": 0.3333333333333333,
+      "18": 0.3333333333333333,
+      "23": 0.25
+    },
+    "accords": {
+      "2": 0.3333333333333333
+    },
+    "intermédiaire": {
+      "2": 0.3333333333333333
+    },
+    "preuve": {
+      "2": 0.6666666666666666
+    },
+    "travail": {
+      "2": 0.3333333333333333,
+      "4": 0.25,
+      "15": 0.3333333333333333
+    },
+    "enjeu": {
+      "2": 0.3333333333333333
+    },
+    "mécanismes": {
+      "2": 0.3333333333333333
+    },
+    "consensus": {
+      "2": 0.3333333333333333
+    },
+    "finance": {
+      "2": 0.3333333333333333,
+      "6": 0.5,
+      "21": 0.25
+    },
+    "supply": {
+      "2": 0.3333333333333333
+    },
+    "chain": {
+      "2": 0.3333333333333333
+    },
+    "santé": {
+      "2": 0.3333333333333333,
+      "20": 1.0,
+      "21": 0.25
+    },
+    "cloud": {
+      "3": 1.0
+    },
+    "computing": {
+      "3": 0.3333333333333333,
+      "7": 0.25
+    },
+    "offre": {
+      "3": 0.3333333333333333
+    },
+    "ressources": {
+      "3": 0.6666666666666666,
+      "12": 0.5
+    },
+    "informatiques": {
+      "3": 0.3333333333333333,
+      "10": 0.25,
+      "17": 0.3333333333333333,
+      "18": 0.3333333333333333
+    },
+    "demande": {
+      "3": 0.3333333333333333
+    },
+    "via": {
+      "3": 0.3333333333333333
+    },
+    "internet": {
+      "3": 0.3333333333333333,
+      "7": 0.5,
+      "10": 0.25
+    },
+    "aws": {
+      "3": 0.3333333333333333
+    },
+    "azure": {
+      "3": 0.3333333333333333
+    },
+    "google": {
+      "3": 0.3333333333333333,
+      "22": 0.2
+    },
+    "principaux": {
+      "3": 0.3333333333333333,
+      "12": 0.5
+    },
+    "fournisseurs": {
+      "3": 0.3333333333333333
+    },
+    "modèles": {
+      "3": 0.3333333333333333,
+      "4": 0.5,
+      "5": 0.5,
+      "8": 0.3333333333333333,
+      "13": 0.3333333333333333,
+      "20": 0.3333333333333333
+    },
+    "incluent": {
+      "3": 0.3333333333333333,
+      "6": 0.5,
+      "11": 0.3333333333333333
+    },
+    "iaas": {
+      "3": 0.3333333333333333
+    },
+    "paas": {
+      "3": 0.3333333333333333
+    },
+    "saas": {
+      "3": 0.3333333333333333
+    },
+    "virtualisation": {
+      "3": 0.3333333333333333
+    },
+    "permet": {
+      "3": 0.3333333333333333,
+      "8": 0.3333333333333333,
+      "12": 0.5,
+      "13": 0.3333333333333333,
+      "14": 0.25,
+      "18": 0.3333333333333333,
+      "19": 0.3333333333333333,
+      "23": 0.25,
+      "24": 0.2
+    },
+    "isolation": {
+      "3": 0.3333333333333333
+    },
+    "conteneurs": {
+      "3": 0.6666666666666666
+    },
+    "docker": {
+      "3": 0.3333333333333333,
+      "18": 0.3333333333333333
+    },
+    "facilitent": {
+      "3": 0.3333333333333333,
+      "18": 0.3333333333333333,
+      "24": 0.2
+    },
+    "déploiement": {
+      "3": 0.3333333333333333,
+      "18": 0.6666666666666666
+    },
+    "applications": {
+      "3": 0.3333333333333333,
+      "13": 0.3333333333333333,
+      "18": 0.3333333333333333
+    },
+    "kubernetes": {
+      "3": 0.3333333333333333,
+      "18": 0.3333333333333333
+    },
+    "orchestre": {
+      "3": 0.3333333333333333
+    },
+    "grande": {
+      "3": 0.3333333333333333,
+      "16": 0.25
+    },
+    "échelle": {
+      "3": 0.3333333333333333,
+      "16": 0.25
+    },
+    "réduit": {
+      "3": 0.3333333333333333
+    },
+    "coûts": {
+      "3": 0.3333333333333333
+    },
+    "infrastructure": {
+      "3": 0.3333333333333333,
+      "18": 0.6666666666666666
+    },
+    "science": {
+      "4": 0.25,
+      "9": 0.3333333333333333
+    },
+    "combine": {
+      "4": 0.25,
+      "23": 0.25
+    },
+    "statistiques": {
+      "4": 0.25
+    },
+    "programmation": {
+      "4": 0.25,
+      "9": 0.3333333333333333,
+      "23": 0.25
+    },
+    "expertise": {
+      "4": 0.25
+    },
+    "métier": {
+      "4": 0.25
+    },
+    "exploration": {
+      "4": 0.25
+    },
+    "eda": {
+      "4": 0.25
+    },
+    "révèle": {
+      "4": 0.25
+    },
+    "patterns": {
+      "4": 0.25,
+      "8": 0.3333333333333333,
+      "19": 0.3333333333333333
+    },
+    "anomalies": {
+      "4": 0.25
+    },
+    "visualisation": {
+      "4": 0.25
+    },
+    "matplotlib": {
+      "4": 0.25
+    },
+    "seaborn": {
+      "4": 0.25
+    },
+    "aide": {
+      "4": 0.25
+    },
+    "comprendre": {
+      "4": 0.25,
+      "13": 0.3333333333333333
+    },
+    "préparation": {
+      "4": 0.25
+    },
+    "représente": {
+      "4": 0.25
+    },
+    "prédictifs": {
+      "4": 0.25,
+      "20": 0.3333333333333333
+    },
+    "caractéristiques": {
+      "4": 0.25
+    },
+    "prédictions": {
+      "4": 0.25
+    },
+    "évaluation": {
+      "4": 0.25
+    },
+    "utilise": {
+      "4": 0.25,
+      "5": 0.5,
+      "7": 0.25,
+      "9": 0.3333333333333333,
+      "11": 0.3333333333333333,
+      "15": 0.3333333333333333,
+      "24": 0.2
+    },
+    "métriques": {
+      "4": 0.25
+    },
+    "accuracy": {
+      "4": 0.25
+    },
+    "score": {
+      "4": 0.25
+    },
+    "deep": {
+      "5": 0.5,
+      "21": 0.25
+    },
+    "learning": {
+      "5": 0.5,
+      "8": 0.3333333333333333,
+      "21": 0.5
+    },
+    "apprentissage": {
+      "5": 0.5,
+      "6": 0.5,
+      "8": 0.3333333333333333
+    },
+    "profond": {
+      "5": 0.5
+    },
+    "réseaux": {
+      "5": 0.5,
+      "6": 0.5,
+      "8": 0.3333333333333333,
+      "10": 0.25,
+      "14": 0.25,
+      "21": 0.25
+    },
+    "neurones": {
+      "5": 0.5,
+      "6": 0.5,
+      "8": 0.3333333333333333,
+      "21": 0.25
+    },
+    "plusieurs": {
+      "5": 0.5
+    },
+    "couches": {
+      "5": 0.5,
+      "10": 0.25
+    },
+    "apprendre": {
+      "5": 0.5,
+      "6": 0.5,
+      "8": 0.3333333333333333,
+      "9": 0.3333333333333333
+    },
+    "représentations": {
+      "5": 0.5
+    },
+    "hiérarchiques": {
+      "5": 0.5
+    },
+    "cnn": {
+      "5": 0.5,
+      "14": 0.25
+    },
+    "utilisés": {
+      "5": 0.5
+    },
+    "vision": {
+      "5": 0.5,
+      "6": 0.5,
+      "14": 0.25
+    },
+    "ordinateur": {
+      "5": 0.5,
+      "6": 0.5,
+      "12": 0.5,
+      "14": 0.25
+    },
+    "rnn": {
+      "5": 0.5
+    },
+    "lstm": {
+      "5": 0.5
+    },
+    "traitent": {
+      "5": 0.5
+    },
+    "séquences": {
+      "5": 0.5
+    },
+    "texte": {
+      "5": 0.5,
+      "13": 1.0
+    },
+    "transformers": {
+      "5": 0.5
+    },
+    "ont": {
+      "5": 0.5,
+      "13": 0.3333333333333333
+    },
+    "révolutionné": {
+      "5": 0.5
+    },
+    "traitement": {
+      "5": 0.5,
+      "6": 0.5,
+      "13": 0.3333333333333333,
+      "14": 0.25,
+      "16": 0.25
+    },
+    "langage": {
+      "5": 1.0,
+      "6": 0.5,
+      "9": 0.3333333333333333,
+      "13": 0.3333333333333333
+    },
+    "naturel": {
+      "5": 0.5,
+      "6": 0.5,
+      "13": 0.3333333333333333
+    },
+    "gpt": {
+      "5": 0.5,
+      "13": 0.3333333333333333
+    },
+    "bert": {
+      "5": 0.5,
+      "13": 0.3333333333333333
+    },
+    "autres": {
+      "5": 0.5
+    },
+    "grands": {
+      "5": 0.5,
+      "16": 0.25
+    },
+    "basés": {
+      "5": 0.5
+    },
+    "architecture": {
+      "5": 0.5
+    },
+    "intelligence": {
+      "6": 1.0,
+      "8": 0.3333333333333333,
+      "20": 0.3333333333333333,
+      "21": 1.0
+    },
+    "artificielle": {
+      "6": 0.5,
+      "8": 0.3333333333333333,
+      "20": 0.3333333333333333,
+      "21": 0.75
+    },
+    "domaine": {
+      "6": 0.5,
+      "10": 0.25,
+      "13": 0.3333333333333333,
+      "21": 0.25
+    },
+    "informatique": {
+      "6": 0.5,
+      "11": 0.3333333333333333,
+      "21": 0.25,
+      "22": 0.6,
+      "23": 0.25
+    },
+    "vise": {
+      "6": 0.5,
+      "21": 0.25
+    },
+    "créer": {
+      "6": 0.5,
+      "21": 0.25,
+      "23": 0.25
+    },
+    "capables": {
+      "6": 0.5,
+      "21": 0.25
+    },
+    "simuler": {
+      "6": 0.5,
+      "21": 0.25
+    },
+    "humaine": {
+      "6": 0.5,
+      "21": 0.25
+    },
+    "branches": {
+      "6": 0.5
+    },
+    "automatique": {
+      "6": 0.5,
+      "8": 0.3333333333333333,
+      "13": 0.6666666666666666
+    },
+    "robotique": {
+      "6": 0.5,
+      "23": 1.0
+    },
+    "artificiels": {
+      "6": 0.5,
+      "21": 0.25
+    },
+    "inspirent": {
+      "6": 0.5,
+      "21": 0.25
+    },
+    "cerveau": {
+      "6": 0.5,
+      "21": 0.25
+    },
+    "humain": {
+      "6": 0.5,
+      "21": 0.25
+    },
+    "partir": {
+      "6": 0.5,
+      "8": 0.3333333333333333
+    },
+    "nombreux": {
+      "6": 0.5,
+      "21": 0.25
+    },
+    "domaines": {
+      "6": 0.5,
+      "21": 0.5
+    },
+    "médecine": {
+      "6": 0.5
+    },
+    "transports": {
+      "6": 0.5,
+      "21": 0.25
+    },
+    "éducation": {
+      "6": 0.5,
+      "21": 0.25
+    },
+    "objets": {
+      "7": 0.25,
+      "14": 0.5
+    },
+    "iot": {
+      "7": 0.75
+    },
+    "connecte": {
+      "7": 0.25
+    },
+    "appareils": {
+      "7": 1.0
+    },
+    "physiques": {
+      "7": 0.25
+    },
+    "capteurs": {
+      "7": 0.25
+    },
+    "collectent": {
+      "7": 0.25
+    },
+    "environnement": {
+      "7": 0.25
+    },
+    "protocoles": {
+      "7": 0.25
+    },
+    "mqtt": {
+      "7": 0.25
+    },
+    "coap": {
+      "7": 0.25
+    },
+    "adaptés": {
+      "7": 0.25
+    },
+    "contraints": {
+      "7": 0.25
+    },
+    "maison": {
+      "7": 0.25
+    },
+    "intelligente": {
+      "7": 0.25
+    },
+    "automatisation": {
+      "7": 0.25,
+      "23": 0.5
+    },
+    "edge": {
+      "7": 0.25
+    },
+    "traite": {
+      "7": 0.25
+    },
+    "près": {
+      "7": 0.25
+    },
+    "source": {
+      "7": 0.25
+    },
+    "sécurité": {
+      "7": 0.25,
+      "10": 0.25,
+      "11": 1.0,
+      "17": 0.6666666666666666,
+      "23": 0.25,
+      "24": 0.2
+    },
+    "défi": {
+      "7": 0.25
+    },
+    "majeur": {
+      "7": 0.25
+    },
+    "milliards": {
+      "7": 0.25
+    },
+    "connectés": {
+      "7": 0.25
+    },
+    "machine": {
+      "8": 0.3333333333333333,
+      "21": 0.25
+    },
+    "branche": {
+      "8": 0.3333333333333333
+    },
+    "machines": {
+      "8": 0.3333333333333333,
+      "10": 0.25,
+      "13": 0.3333333333333333,
+      "14": 0.25,
+      "21": 0.25,
+      "23": 0.25
+    },
+    "explicitement": {
+      "8": 0.3333333333333333
+    },
+    "programmées": {
+      "8": 0.3333333333333333
+    },
+    "supervisés": {
+      "8": 0.6666666666666666
+    },
+    "étiquetées": {
+      "8": 0.3333333333333333
+    },
+    "entraîner": {
+      "8": 0.3333333333333333
+    },
+    "découvrent": {
+      "8": 0.3333333333333333
+    },
+    "cachés": {
+      "8": 0.3333333333333333
+    },
+    "forêts": {
+      "8": 0.3333333333333333
+    },
+    "aléatoires": {
+      "8": 0.3333333333333333
+    },
+    "svm": {
+      "8": 0.3333333333333333
+    },
+    "exemples": {
+      "8": 0.3333333333333333
+    },
+    "populaires": {
+      "8": 0.3333333333333333,
+      "18": 0.3333333333333333
+    },
+    "python": {
+      "9": 0.6666666666666666
+    },
+    "polyvalent": {
+      "9": 0.3333333333333333
+    },
+    "facile": {
+      "9": 0.3333333333333333
+    },
+    "largement": {
+      "9": 0.3333333333333333
+    },
+    "utilisé": {
+      "9": 0.3333333333333333
+    },
+    "développement": {
+      "9": 0.6666666666666666,
+      "15": 0.6666666666666666,
+      "18": 0.3333333333333333,
+      "19": 0.3333333333333333,
+      "24": 0.6
+    },
+    "web": {
+      "9": 0.6666666666666666,
+      "24": 1.0
+    },
+    "bibliothèques": {
+      "9": 0.3333333333333333
+    },
+    "numpy": {
+      "9": 0.3333333333333333
+    },
+    "pandas": {
+      "9": 0.3333333333333333
+    },
+    "scikit": {
+      "9": 0.3333333333333333
+    },
+    "learn": {
+      "9": 0.3333333333333333
+    },
+    "essentielles": {
+      "9": 0.3333333333333333
+    },
+    "analyse": {
+      "9": 0.3333333333333333,
+      "13": 0.3333333333333333,
+      "16": 0.25
+    },
+    "flask": {
+      "9": 0.3333333333333333
+    },
+    "django": {
+      "9": 0.3333333333333333
+    },
+    "permettent": {
+      "9": 0.3333333333333333,
+      "10": 0.25,
+      "12": 0.5,
+      "16": 0.25
+    },
+    "indentation": {
+      "9": 0.3333333333333333
+    },
+    "structurer": {
+      "9": 0.3333333333333333
+    },
+    "code": {
+      "9": 0.3333333333333333,
+      "18": 0.6666666666666666,
+      "19": 0.3333333333333333
+    },
+    "listes": {
+      "9": 0.3333333333333333
+    },
+    "dictionnaires": {
+      "9": 0.3333333333333333
+    },
+    "tuples": {
+      "9": 0.3333333333333333
+    },
+    "base": {
+      "9": 0.3333333333333333,
+      "10": 0.25,
+      "14": 0.25
+    },
+    "communication": {
+      "10": 0.25,
+      "12": 0.5
+    },
+    "ordinateurs": {
+      "10": 0.25,
+      "22": 0.2
+    },
+    "modèle": {
+      "10": 0.25,
+      "17": 0.3333333333333333
+    },
+    "osi": {
+      "10": 0.25
+    },
+    "définit": {
+      "10": 0.25,
+      "15": 0.3333333333333333
+    },
+    "réseau": {
+      "10": 1.0
+    },
+    "protocole": {
+      "10": 0.25
+    },
+    "tcp": {
+      "10": 0.25
+    },
+    "adresses": {
+      "10": 0.5
+    },
+    "identifient": {
+      "10": 0.25,
+      "11": 0.3333333333333333
+    },
+    "dns": {
+      "10": 0.25
+    },
+    "traduit": {
+      "10": 0.25
+    },
+    "noms": {
+      "10": 0.25
+    },
+    "routeurs": {
+      "10": 0.25
+    },
+    "dirigent": {
+      "10": 0.25
+    },
+    "trafic": {
+      "10": 0.25
+    },
+    "comprend": {
+      "10": 0.25
+    },
+    "pare": {
+      "10": 0.25
+    },
+    "feux": {
+      "10": 0.25
+    },
+    "vpn": {
+      "10": 0.25
+    },
+    "chiffrement": {
+      "10": 0.25,
+      "11": 0.3333333333333333
+    },
+    "protège": {
+      "11": 0.6666666666666666,
+      "17": 0.3333333333333333
+    },
+    "contre": {
+      "11": 0.3333333333333333,
+      "17": 0.3333333333333333,
+      "24": 0.2
+    },
+    "menaces": {
+      "11": 0.3333333333333333,
+      "17": 0.3333333333333333
+    },
+    "confidentielles": {
+      "11": 0.3333333333333333
+    },
+    "attaques": {
+      "11": 0.3333333333333333,
+      "17": 0.6666666666666666
+    },
+    "courantes": {
+      "11": 0.3333333333333333
+    },
+    "phishing": {
+      "11": 0.3333333333333333,
+      "17": 0.3333333333333333
+    },
+    "ransomwares": {
+      "11": 0.3333333333333333,
+      "17": 0.3333333333333333
+    },
+    "injections": {
+      "11": 0.3333333333333333
+    },
+    "authentification": {
+      "11": 0.3333333333333333
+    },
+    "deux": {
+      "11": 0.3333333333333333
+    },
+    "facteurs": {
+      "11": 0.3333333333333333
+    },
+    "comptes": {
+      "11": 0.3333333333333333
+    },
+    "audits": {
+      "11": 0.3333333333333333
+    },
+    "vulnérabilités": {
+      "11": 0.3333333333333333
+    },
+    "cryptographie": {
+      "11": 0.3333333333333333,
+      "22": 0.2
+    },
+    "asymétrique": {
+      "11": 0.3333333333333333
+    },
+    "paires": {
+      "11": 0.3333333333333333
+    },
+    "clés": {
+      "11": 0.3333333333333333,
+      "13": 0.3333333333333333
+    },
+    "publique": {
+      "11": 0.3333333333333333
+    },
+    "privée": {
+      "11": 0.3333333333333333
+    },
+    "système": {
+      "12": 1.0
+    },
+    "exploitation": {
+      "12": 0.5
+    },
+    "gère": {
+      "12": 0.5
+    },
+    "matérielles": {
+      "12": 0.5
+    },
+    "logicielles": {
+      "12": 0.5
+    },
+    "linux": {
+      "12": 0.5
+    },
+    "windows": {
+      "12": 0.5
+    },
+    "macos": {
+      "12": 0.5
+    },
+    "gestion": {
+      "12": 1.0
+    },
+    "processus": {
+      "12": 0.5
+    },
+    "simultanée": {
+      "12": 0.5
+    },
+    "programmes": {
+      "12": 0.5
+    },
+    "alloue": {
+      "12": 0.5
+    },
+    "libère": {
+      "12": 0.5
+    },
+    "ram": {
+      "12": 0.5
+    },
+    "fichiers": {
+      "12": 0.5
+    },
+    "organise": {
+      "12": 0.5
+    },
+    "disque": {
+      "12": 0.5
+    },
+    "pilotes": {
+      "12": 0.5
+    },
+    "matériel": {
+      "12": 0.5
+    },
+    "nlp": {
+      "13": 0.3333333333333333
+    },
+    "générer": {
+      "13": 0.3333333333333333
+    },
+    "tokenisation": {
+      "13": 0.3333333333333333
+    },
+    "divise": {
+      "13": 0.3333333333333333
+    },
+    "unités": {
+      "13": 0.3333333333333333
+    },
+    "lemmatisation": {
+      "13": 0.3333333333333333
+    },
+    "stemming": {
+      "13": 0.3333333333333333
+    },
+    "normalisent": {
+      "13": 0.3333333333333333
+    },
+    "mots": {
+      "13": 0.6666666666666666
+    },
+    "langue": {
+      "13": 0.3333333333333333
+    },
+    "transformé": {
+      "13": 0.3333333333333333
+    },
+    "traduction": {
+      "13": 0.3333333333333333
+    },
+    "sentiment": {
+      "13": 0.3333333333333333
+    },
+    "génération": {
+      "13": 0.3333333333333333
+    },
+    "embeddings": {
+      "13": 0.3333333333333333
+    },
+    "représentent": {
+      "13": 0.3333333333333333
+    },
+    "vecteurs": {
+      "13": 0.3333333333333333
+    },
+    "interpréter": {
+      "14": 0.25
+    },
+    "images": {
+      "14": 1.0,
+      "20": 0.3333333333333333
+    },
+    "convolutifs": {
+      "14": 0.25
+    },
+    "reconnaissance": {
+      "14": 0.25
+    },
+    "détection": {
+      "14": 0.25
+    },
+    "localise": {
+      "14": 0.25
+    },
+    "classifie": {
+      "14": 0.25
+    },
+    "image": {
+      "14": 0.25
+    },
+    "segmentation": {
+      "14": 0.25
+    },
+    "sémantique": {
+      "14": 0.25
+    },
+    "attribue": {
+      "14": 0.25
+    },
+    "classe": {
+      "14": 0.25
+    },
+    "chaque": {
+      "14": 0.25
+    },
+    "pixel": {
+      "14": 0.25
+    },
+    "opencv": {
+      "14": 0.25
+    },
+    "bibliothèque": {
+      "14": 0.25
+    },
+    "populaire": {
+      "14": 0.25
+    },
+    "gans": {
+      "14": 0.25
+    },
+    "génèrent": {
+      "14": 0.25
+    },
+    "réalistes": {
+      "14": 0.25
+    },
+    "méthodes": {
+      "15": 1.0
+    },
+    "agiles": {
+      "15": 1.0
+    },
+    "favorisent": {
+      "15": 0.3333333333333333
+    },
+    "collaboration": {
+      "15": 0.3333333333333333
+    },
+    "logiciel": {
+      "15": 0.3333333333333333,
+      "19": 1.0
+    },
+    "scrum": {
+      "15": 0.3333333333333333
+    },
+    "sprints": {
+      "15": 0.3333333333333333
+    },
+    "semaines": {
+      "15": 0.3333333333333333
+    },
+    "cérémonies": {
+      "15": 0.3333333333333333
+    },
+    "régulières": {
+      "15": 0.3333333333333333
+    },
+    "détails": {
+      "15": 0.3333333333333333,
+      "16": 0.25,
+      "17": 0.3333333333333333,
+      "18": 0.3333333333333333,
+      "19": 0.3333333333333333,
+      "20": 0.3333333333333333,
+      "21": 0.25,
+      "22": 0.2,
+      "23": 0.25,
+      "24": 0.2
+    },
+    "kanban": {
+      "15": 0.3333333333333333
+    },
+    "visualise": {
+      "15": 0.3333333333333333
+    },
+    "flux": {
+      "15": 0.3333333333333333
+    },
+    "tableau": {
+      "15": 0.3333333333333333
+    },
+    "extreme": {
+      "15": 0.3333333333333333
+    },
+    "programming": {
+      "15": 0.3333333333333333
+    },
+    "met": {
+      "15": 0.3333333333333333
+    },
+    "accent": {
+      "15": 0.3333333333333333
+    },
+    "bonnes": {
+      "15": 0.3333333333333333
+    },
+    "pratiques": {
+      "15": 0.3333333333333333
+    },
+    "manifeste": {
+      "15": 0.3333333333333333
+    },
+    "agile": {
+      "15": 0.3333333333333333
+    },
+    "valeurs": {
+      "15": 0.3333333333333333
+    },
+    "principes": {
+      "15": 0.3333333333333333,
+      "19": 0.6666666666666666
+    },
+    "big": {
+      "16": 1.0
+    },
+    "data": {
+      "16": 1.0
+    },
+    "analytics": {
+      "16": 0.5
+    },
+    "désigne": {
+      "16": 0.25
+    },
+    "ensembles": {
+      "16": 0.25
+    },
+    "trop": {
+      "16": 0.25
+    },
+    "traités": {
+      "16": 0.25
+    },
+    "outils": {
+      "16": 0.25,
+      "18": 0.3333333333333333
+    },
+    "traditionnels": {
+      "16": 0.25
+    },
+    "hadoop": {
+      "16": 0.25
+    },
+    "spark": {
+      "16": 0.25
+    },
+    "frameworks": {
+      "16": 0.25,
+      "24": 0.2
+    },
+    "volume": {
+      "16": 0.25
+    },
+    "vitesse": {
+      "16": 0.25
+    },
+    "variété": {
+      "16": 0.25
+    },
+    "véracité": {
+      "16": 0.25
+    },
+    "valeur": {
+      "16": 0.25
+    },
+    "entrepôts": {
+      "16": 0.25
+    },
+    "snowflake": {
+      "16": 0.25
+    },
+    "bigquery": {
+      "16": 0.25
+    },
+    "cybersécurité": {
+      "17": 1.0
+    },
+    "malveillantes": {
+      "17": 0.3333333333333333
+    },
+    "malwares": {
+      "17": 0.3333333333333333
+    },
+    "ddos": {
+      "17": 0.3333333333333333
+    },
+    "certifications": {
+      "17": 0.3333333333333333
+    },
+    "cissp": {
+      "17": 0.3333333333333333
+    },
+    "ceh": {
+      "17": 0.3333333333333333
+    },
+    "valident": {
+      "17": 0.3333333333333333
+    },
+    "compétences": {
+      "17": 0.3333333333333333
+    },
+    "zero": {
+      "17": 0.3333333333333333
+    },
+    "trust": {
+      "17": 0.3333333333333333
+    },
+    "confiance": {
+      "17": 0.3333333333333333
+    },
+    "aucun": {
+      "17": 0.3333333333333333
+    },
+    "acteur": {
+      "17": 0.3333333333333333
+    },
+    "défaut": {
+      "17": 0.3333333333333333
+    },
+    "devops": {
+      "18": 1.0
+    },
+    "culture": {
+      "18": 0.3333333333333333
+    },
+    "rapproche": {
+      "18": 0.3333333333333333
+    },
+    "opérations": {
+      "18": 0.3333333333333333
+    },
+    "intégration": {
+      "18": 0.3333333333333333,
+      "19": 0.3333333333333333
+    },
+    "continue": {
+      "18": 0.3333333333333333
+    },
+    "continu": {
+      "18": 0.3333333333333333
+    },
+    "tests": {
+      "18": 0.3333333333333333,
+      "19": 0.3333333333333333
+    },
+    "déploiements": {
+      "18": 0.3333333333333333
+    },
+    "jenkins": {
+      "18": 0.3333333333333333
+    },
+    "gitlab": {
+      "18": 0.3333333333333333
+    },
+    "github": {
+      "18": 0.3333333333333333
+    },
+    "actions": {
+      "18": 0.3333333333333333
+    },
+    "conteneurisées": {
+      "18": 0.3333333333333333
+    },
+    "gérer": {
+      "18": 0.3333333333333333
+    },
+    "génie": {
+      "19": 1.0
+    },
+    "applique": {
+      "19": 0.3333333333333333
+    },
+    "ingénierie": {
+      "19": 0.3333333333333333
+    },
+    "logiciels": {
+      "19": 0.6666666666666666
+    },
+    "design": {
+      "19": 0.3333333333333333
+    },
+    "solutions": {
+      "19": 0.3333333333333333
+    },
+    "réutilisables": {
+      "19": 0.3333333333333333
+    },
+    "problèmes": {
+      "19": 0.3333333333333333,
+      "22": 0.2
+    },
+    "courants": {
+      "19": 0.3333333333333333
+    },
+    "solid": {
+      "19": 0.3333333333333333
+    },
+    "ensemble": {
+      "19": 0.3333333333333333
+    },
+    "orienté": {
+      "19": 0.3333333333333333
+    },
+    "objet": {
+      "19": 0.3333333333333333
+    },
+    "maintenable": {
+      "19": 0.3333333333333333
+    },
+    "unitaires": {
+      "19": 0.3333333333333333
+    },
+    "bout": {
+      "19": 0.6666666666666666
+    },
+    "qualité": {
+      "19": 0.3333333333333333
+    },
+    "uml": {
+      "19": 0.3333333333333333
+    },
+    "modéliser": {
+      "19": 0.3333333333333333
+    },
+    "transforme": {
+      "20": 0.3333333333333333
+    },
+    "secteur": {
+      "20": 0.3333333333333333
+    },
+    "diagnostic": {
+      "20": 0.3333333333333333
+    },
+    "analysent": {
+      "20": 0.3333333333333333
+    },
+    "médicales": {
+      "20": 0.3333333333333333
+    },
+    "précision": {
+      "20": 0.3333333333333333
+    },
+    "comparable": {
+      "20": 0.3333333333333333
+    },
+    "médecins": {
+      "20": 0.3333333333333333
+    },
+    "anticipent": {
+      "20": 0.3333333333333333
+    },
+    "risques": {
+      "20": 0.3333333333333333
+    },
+    "maladies": {
+      "20": 0.3333333333333333
+    },
+    "robots": {
+      "20": 0.3333333333333333,
+      "23": 0.75
+    },
+    "chirurgicaux": {
+      "20": 0.3333333333333333
+    },
+    "assistent": {
+      "20": 0.3333333333333333
+    },
+    "chirurgiens": {
+      "20": 0.3333333333333333
+    },
+    "découverte": {
+      "20": 0.3333333333333333
+    },
+    "médicaments": {
+      "20": 0.3333333333333333
+    },
+    "accélérée": {
+      "20": 0.3333333333333333
+    },
+    "introduction": {
+      "21": 0.5
+    },
+    "loisirs": {
+      "21": 0.25
+    },
+    "quantique": {
+      "22": 1.0
+    },
+    "exploite": {
+      "22": 0.2
+    },
+    "phénomènes": {
+      "22": 0.2
+    },
+    "quantiques": {
+      "22": 0.4
+    },
+    "superposition": {
+      "22": 0.2
+    },
+    "intrication": {
+      "22": 0.2
+    },
+    "qubits": {
+      "22": 0.2
+    },
+    "peuvent": {
+      "22": 0.2
+    },
+    "représenter": {
+      "22": 0.2
+    },
+    "simultanément": {
+      "22": 0.2
+    },
+    "shor": {
+      "22": 0.2
+    },
+    "grover": {
+      "22": 0.2
+    },
+    "avantages": {
+      "22": 0.2
+    },
+    "exponentiels": {
+      "22": 0.2
+    },
+    "certains": {
+      "22": 0.2
+    },
+    "ibm": {
+      "22": 0.2
+    },
+    "wave": {
+      "22": 0.2
+    },
+    "développent": {
+      "22": 0.2
+    },
+    "post": {
+      "22": 0.2
+    },
+    "prépare": {
+      "22": 0.2
+    },
+    "ère": {
+      "22": 0.2
+    },
+    "mécanique": {
+      "23": 0.25
+    },
+    "électronique": {
+      "23": 0.25
+    },
+    "autonomes": {
+      "23": 0.25
+    },
+    "industriels": {
+      "23": 0.25
+    },
+    "chaînes": {
+      "23": 0.25
+    },
+    "production": {
+      "23": 0.25
+    },
+    "ros": {
+      "23": 0.25
+    },
+    "robot": {
+      "23": 0.25
+    },
+    "operating": {
+      "23": 0.25
+    },
+    "system": {
+      "23": 0.25
+    },
+    "framework": {
+      "23": 0.25
+    },
+    "standard": {
+      "23": 0.25
+    },
+    "collaborative": {
+      "23": 0.25
+    },
+    "travailler": {
+      "23": 0.25
+    },
+    "côtés": {
+      "23": 0.25
+    },
+    "humains": {
+      "23": 0.25
+    },
+    "toute": {
+      "23": 0.25
+    },
+    "moderne": {
+      "24": 0.6
+    },
+    "html": {
+      "24": 0.2
+    },
+    "css": {
+      "24": 0.2
+    },
+    "javascript": {
+      "24": 0.4
+    },
+    "react": {
+      "24": 0.2
+    },
+    "vue": {
+      "24": 0.2
+    },
+    "angular": {
+      "24": 0.2
+    },
+    "création": {
+      "24": 0.2
+    },
+    "interfaces": {
+      "24": 0.2
+    },
+    "utilisateur": {
+      "24": 0.2
+    },
+    "réactives": {
+      "24": 0.2
+    },
+    "performantes": {
+      "24": 0.2
+    },
+    "node": {
+      "24": 0.2
+    },
+    "côté": {
+      "24": 0.2
+    },
+    "serveur": {
+      "24": 0.2
+    },
+    "rest": {
+      "24": 0.2
+    },
+    "graphql": {
+      "24": 0.2
+    },
+    "approches": {
+      "24": 0.2
+    },
+    "api": {
+      "24": 0.2
+    },
+    "inclut": {
+      "24": 0.2
+    },
+    "https": {
+      "24": 0.2
+    },
+    "cors": {
+      "24": 0.2
+    },
+    "protection": {
+      "24": 0.2
+    },
+    "xss": {
+      "24": 0.2
+    },
+    "csrf": {
+      "24": 0.2
+    }
+  }
+}

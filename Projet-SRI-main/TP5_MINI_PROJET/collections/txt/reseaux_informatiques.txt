@@ -1,0 +1,1 @@
+Les réseaux informatiques permettent la communication entre ordinateurs. Le modèle OSI définit 7 couches de réseau. Le protocole TCP/IP est la base d'Internet. Les adresses IP identifient les machines sur le réseau. Le DNS traduit les noms de domaine en adresses IP. Les routeurs dirigent le trafic réseau. La sécurité réseau comprend les pare-feux, VPN et chiffrement.
